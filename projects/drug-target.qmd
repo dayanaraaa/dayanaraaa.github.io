@@ -1,5 +1,5 @@
 ---
-title: "Drug–target activity prediction"
+title: "Drug-target activity prediction"
 ---
 
 ## The question
