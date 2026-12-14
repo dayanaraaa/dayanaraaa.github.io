@@ -18,7 +18,7 @@ Analyses of biological and clinical data, each with the question, the data, the 
 :::
 
 ::: {.project-row}
-### [Drug–target activity prediction](drug-target.qmd)
+### [Drug-target activity prediction](drug-target.qmd)
 <p class="meta">Cheminformatics · Python, RDKit · in progress</p>
 <p>Predicting compound activity from ChEMBL, comparing random and scaffold splits.</p>
 :::
