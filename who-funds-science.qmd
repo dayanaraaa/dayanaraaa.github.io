@@ -2,7 +2,9 @@
 title: "Who funds science?"
 ---
 
-Short, plain-English posts on how science is paid for, and what that means for your career. Pick the question you are asking.
+Short, plain-English posts exploring how science is funded, and what that means for your career.
+
+I'm documenting the questions I've had while exploring this field, along with the answers I've found to help me better understand the landscape. I'm sharing what I learn in the hope that it helps other aspiring professionals looking to break into the field, too!
 
 ## "Everyone says join a small biotech startup"
 

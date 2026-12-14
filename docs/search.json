@@ -4,7 +4,7 @@
     "href": "who-funds-science.html",
     "title": "Who funds science?",
     "section": "",
-    "text": "Short, plain-English posts on how science is paid for, and what that means for your career. Pick the question you are asking."
+    "text": "Short, plain-English posts exploring how science is funded, and what that means for your career.\nI’m documenting the questions I’ve had while exploring this field, along with the answers I’ve found to help me better understand the landscape. I’m sharing what I learn in the hope that it helps other aspiring professionals looking to break into the field, too!"
   },
   {
     "objectID": "who-funds-science.html#everyone-says-join-a-small-biotech-startup",
@@ -42,46 +42,53 @@
     "text": "Dayanara Leyva\n\n\nportfolio\n\n\n\nBioinformatics and data science graduate. I turn biological and clinical data into clear answers.\n\n\n\n\n\n\nMy dissertation in numbers\n\n\n\n\n5,815\n\n\nbacterial species analysed\n\n\n\n\n0.94\n\n\nROC-AUC, random forest\n\n\n\n\n95%\n\n\nof the top feature’s variation explained by genus\n\n\n\n\n\n\nSelected work\n\n\n\nCopper chaperones and phylogenetic confounding\n\nMaster of Data Science dissertation, Durham University\n\n\nMachine learning on protein sequences from 5,815 bacterial species, and why the strongest features reflected ancestry rather than function.\n\n\n\nAntimicrobial resistance in England\n\nResearch briefing, coming soon\n\n\nWhere resistance is rising fastest, and what it means for the NHS.\n\n\n\nAll projects\n\n\n\nWhat I work with\n\n\n\nR and tidyverse\n\n\nPython\n\n\nSQL\n\n\nMachine learning\n\n\nBLAST+ and Biopython\n\n\nscikit-learn\n\n\nHPC clusters\n\n\nGit and GitHub\n\n\nClinical data\n\n\n\n\n\n\n\nWho funds science?\n\nA plain-English series on how science is paid for, for graduates weighing startups, industry, the public sector and academia.\nRead the series"
   },
   {
-    "objectID": "projects/clinical-trials.html",
-    "href": "projects/clinical-trials.html",
-    "title": "UK clinical trials landscape",
+    "objectID": "projects/dissertation.html",
+    "href": "projects/dissertation.html",
+    "title": "Copper chaperones and phylogenetic confounding",
     "section": "",
-    "text": "Placeholder"
+    "text": "The copper enzyme NirK needs a partner protein, PCuAC, to receive its copper, yet many bacteria carry one without the other. Can features of their protein sequences predict when the two occur together?"
   },
   {
-    "objectID": "projects/clinical-trials.html#the-question",
-    "href": "projects/clinical-trials.html#the-question",
-    "title": "UK clinical trials landscape",
+    "objectID": "projects/dissertation.html#the-question",
+    "href": "projects/dissertation.html#the-question",
+    "title": "Copper chaperones and phylogenetic confounding",
     "section": "",
-    "text": "Placeholder"
+    "text": "The copper enzyme NirK needs a partner protein, PCuAC, to receive its copper, yet many bacteria carry one without the other. Can features of their protein sequences predict when the two occur together?"
   },
   {
-    "objectID": "projects/clinical-trials.html#the-data",
-    "href": "projects/clinical-trials.html#the-data",
-    "title": "UK clinical trials landscape",
+    "objectID": "projects/dissertation.html#the-data",
+    "href": "projects/dissertation.html#the-data",
+    "title": "Copper chaperones and phylogenetic confounding",
     "section": "The data",
-    "text": "The data\n\nPlaceholder"
+    "text": "The data\nValidated NirK and PCuAC sequences from the NCBI RefSeq protein database, resolved to 5,815 bacterial species."
   },
   {
-    "objectID": "projects/clinical-trials.html#the-approach",
-    "href": "projects/clinical-trials.html#the-approach",
-    "title": "UK clinical trials landscape",
+    "objectID": "projects/dissertation.html#the-approach",
+    "href": "projects/dissertation.html#the-approach",
+    "title": "Copper chaperones and phylogenetic confounding",
     "section": "The approach",
-    "text": "The approach\n\nPlaceholder"
+    "text": "The approach\n\nPlaceholder: a simple pipeline figure goes here, from BLAST search to validation, features and models."
   },
   {
-    "objectID": "projects/clinical-trials.html#what-i-found",
-    "href": "projects/clinical-trials.html#what-i-found",
-    "title": "UK clinical trials landscape",
+    "objectID": "projects/dissertation.html#what-i-found",
+    "href": "projects/dissertation.html#what-i-found",
+    "title": "Copper chaperones and phylogenetic confounding",
     "section": "What I found",
-    "text": "What I found\n\nPlaceholder"
+    "text": "What I found\n\n\n\n0.94\n\n\nROC-AUC for predicting PCuAC from NirK features\n\n\n\n\n0.55\n\n\nF1 with whole genera held out (inner ring: 0.21 baseline)\n\n\n\n\n95%\n\n\nof the top feature’s variation explained by genus\n\n\n\nThe model worked, but its favourite feature mostly tracked ancestry. A feature can look important while only reflecting shared lineage, and the signal that survives held-out genera is the honest result."
   },
   {
-    "objectID": "projects/clinical-trials.html#code",
-    "href": "projects/clinical-trials.html#code",
-    "title": "UK clinical trials landscape",
+    "objectID": "projects/dissertation.html#what-i-would-do-next",
+    "href": "projects/dissertation.html#what-i-would-do-next",
+    "title": "Copper chaperones and phylogenetic confounding",
+    "section": "What I would do next",
+    "text": "What I would do next\n\nPlaceholder: two or three sentences."
+  },
+  {
+    "objectID": "projects/dissertation.html#code",
+    "href": "projects/dissertation.html#code",
+    "title": "Copper chaperones and phylogenetic confounding",
     "section": "Code",
-    "text": "Code\n\nPlaceholder"
+    "text": "Code\n\nPlaceholder: link to the GitHub repository."
   },
   {
     "objectID": "projects/drug-target.html",
@@ -179,56 +186,56 @@
     "href": "projects/index.html",
     "title": "Projects",
     "section": "",
-    "text": "Analyses of biological and clinical data, each with the question, the data, the approach and the code.\n\n\nCopper chaperones and phylogenetic confounding\n\nMaster of Data Science dissertation · Python, R, BLAST, scikit-learn\n\n\nCan protein sequence features predict whether two copper proteins occur together across bacteria?\n\n\n\nAntimicrobial resistance in England\n\nResearch briefing · R, public health data · coming soon\n\n\nA two-page brief on where resistance is rising, built from UKHSA and Fingertips data.\n\n\n\nDrug–target activity prediction\n\nCheminformatics · Python, RDKit · in progress\n\n\nPredicting compound activity from ChEMBL, comparing random and scaffold splits.\n\n\n\nUK clinical trials landscape\n\nClinical data · R, SQL · coming soon\n\n\nWhich conditions, phases and sponsors dominate UK trials, and how that has changed."
+    "text": "Analyses of biological and clinical data, each with the question, the data, the approach and the code.\n\n\nCopper chaperones and phylogenetic confounding\n\nMaster of Data Science dissertation · Python, R, BLAST, scikit-learn\n\n\nCan protein sequence features predict whether two copper proteins occur together across bacteria?\n\n\n\nAntimicrobial resistance in England\n\nResearch briefing · R, public health data · coming soon\n\n\nA two-page brief on where resistance is rising, built from UKHSA and Fingertips data.\n\n\n\nDrug–target activity prediction\n\nCheminformatics · Python, RDKit · in progress\n\n\nPredicting compound activity from ChEMBL, comparing random and scaffold splits.\n\n\n\nUK clinical trials landscape\n\nClinical data · R, SQL · coming soon\n\n\nWhich conditions, phases and sponsors dominate UK trials, and how that has changed.\n\n\n\n\nEarlier research\n\n\n\nDrug targets in West Nile virus\n\nCURIE internship, 2024–2025 · AlphaFold2, Rate4Site, PyMOL\n\n\nFinding slowly evolving pockets on the NS5 protein that could anchor a broad antiviral.\n\n\n\nConserved drug pockets in coronaviruses\n\nCoronaCURE, 2024 · phylogenetics, PockDrug\n\n\nWhich NSP12 and NSP13 pockets stay conserved as the virus evolves."
   },
   {
-    "objectID": "projects/dissertation.html",
-    "href": "projects/dissertation.html",
-    "title": "Copper chaperones and phylogenetic confounding",
+    "objectID": "projects/west-nile-ns5.html",
+    "href": "projects/west-nile-ns5.html",
+    "title": "Drug targets in West Nile virus",
     "section": "",
-    "text": "The copper enzyme NirK needs a partner protein, PCuAC, to receive its copper, yet many bacteria carry one without the other. Can features of their protein sequences predict when the two occur together?"
+    "text": "There is no approved treatment for West Nile virus in humans, and vaccines against related viruses can trigger antibody-dependent enhancement. Which pockets on the viral NS5 protein are the most promising targets for an antiviral drug that could work across the flavivirus family?"
   },
   {
-    "objectID": "projects/dissertation.html#the-question",
-    "href": "projects/dissertation.html#the-question",
-    "title": "Copper chaperones and phylogenetic confounding",
+    "objectID": "projects/west-nile-ns5.html#the-question",
+    "href": "projects/west-nile-ns5.html#the-question",
+    "title": "Drug targets in West Nile virus",
     "section": "",
-    "text": "The copper enzyme NirK needs a partner protein, PCuAC, to receive its copper, yet many bacteria carry one without the other. Can features of their protein sequences predict when the two occur together?"
+    "text": "There is no approved treatment for West Nile virus in humans, and vaccines against related viruses can trigger antibody-dependent enhancement. Which pockets on the viral NS5 protein are the most promising targets for an antiviral drug that could work across the flavivirus family?"
   },
   {
-    "objectID": "projects/dissertation.html#the-data",
-    "href": "projects/dissertation.html#the-data",
-    "title": "Copper chaperones and phylogenetic confounding",
+    "objectID": "projects/west-nile-ns5.html#the-data",
+    "href": "projects/west-nile-ns5.html#the-data",
+    "title": "Drug targets in West Nile virus",
     "section": "The data",
-    "text": "The data\nValidated NirK and PCuAC sequences from the NCBI RefSeq protein database, resolved to 5,815 bacterial species."
+    "text": "The data\nThe West Nile virus NS5 protein sequence and its eighteen closest relatives found by BLAST, including dengue, Zika, yellow fever and tick-borne encephalitis viruses."
   },
   {
-    "objectID": "projects/dissertation.html#the-approach",
-    "href": "projects/dissertation.html#the-approach",
-    "title": "Copper chaperones and phylogenetic confounding",
+    "objectID": "projects/west-nile-ns5.html#the-approach",
+    "href": "projects/west-nile-ns5.html#the-approach",
+    "title": "Drug targets in West Nile virus",
     "section": "The approach",
-    "text": "The approach\n\nPlaceholder: a simple pipeline figure goes here, from BLAST search to validation, features and models."
+    "text": "The approach\n\nAligned the sequences in Jalview and built a phylogenetic tree in IQ-TREE, so each protein position could be read in its evolutionary context.\nMeasured how fast each position evolves using Rate4Site, with the output parsed and plotted in Python.\nPredicted the 3D structure with AlphaFold2 through ColabFold, and kept the highest-confidence model.\nMapped evolutionary rate and model confidence onto the structure in PyMOL, and predicted disordered regions with IUPred.\nScored candidate binding pockets for druggability with PockDrug."
   },
   {
-    "objectID": "projects/dissertation.html#what-i-found",
-    "href": "projects/dissertation.html#what-i-found",
-    "title": "Copper chaperones and phylogenetic confounding",
+    "objectID": "projects/west-nile-ns5.html#what-i-found",
+    "href": "projects/west-nile-ns5.html#what-i-found",
+    "title": "Drug targets in West Nile virus",
     "section": "What I found",
-    "text": "What I found\n\n\n\n0.94\n\n\nROC-AUC for predicting PCuAC from NirK features\n\n\n\n\n0.55\n\n\nF1 with whole genera held out (inner ring: 0.21 baseline)\n\n\n\n\n95%\n\n\nof the top feature’s variation explained by genus\n\n\n\nThe model worked, but its favourite feature mostly tracked ancestry. A feature can look important while only reflecting shared lineage, and the signal that survives held-out genera is the honest result."
+    "text": "What I found\nTwo pockets stood out, scoring well on all three criteria at once: slow evolution, high model confidence and low disorder. A drug aimed at a slowly evolving pocket should keep working for longer, and because NS5 is conserved across the family, West Nile virus works well as a prototype for a broader antiviral.\n\nPlaceholder: add one figure here, such as the 3D structure coloured by evolutionary rate."
   },
   {
-    "objectID": "projects/dissertation.html#what-i-would-do-next",
-    "href": "projects/dissertation.html#what-i-would-do-next",
-    "title": "Copper chaperones and phylogenetic confounding",
+    "objectID": "projects/west-nile-ns5.html#what-i-would-do-next",
+    "href": "projects/west-nile-ns5.html#what-i-would-do-next",
+    "title": "Drug targets in West Nile virus",
     "section": "What I would do next",
-    "text": "What I would do next\n\nPlaceholder: two or three sentences."
+    "text": "What I would do next\n\nPlaceholder: one or two sentences, for example testing the pockets experimentally or checking them in other flaviviruses."
   },
   {
-    "objectID": "projects/dissertation.html#code",
-    "href": "projects/dissertation.html#code",
-    "title": "Copper chaperones and phylogenetic confounding",
-    "section": "Code",
-    "text": "Code\n\nPlaceholder: link to the GitHub repository."
+    "objectID": "projects/west-nile-ns5.html#notes",
+    "href": "projects/west-nile-ns5.html#notes",
+    "title": "Drug targets in West Nile virus",
+    "section": "Notes",
+    "text": "Notes\nThis work was carried out in the CURIE programme at Florida International University, supported by NIH award R25AI170382, under the direction of Dr Jessica Liberles. The manuscript is a draft and the findings are preliminary."
   },
   {
     "objectID": "about.html",
@@ -242,6 +249,6 @@
     "href": "about.html#cv",
     "title": "About",
     "section": "CV",
-    "text": "CV\n\nPlaceholder currentlyy."
+    "text": "CV\n\nPlaceholder: link to a PDF of your CV."
   }
 ]

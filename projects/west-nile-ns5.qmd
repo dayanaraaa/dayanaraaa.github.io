@@ -1,0 +1,34 @@
+---
+title: "Drug targets in West Nile virus"
+subtitle: "Undergraduate research, CURIE internship, Florida International University, 2024–2025"
+---
+
+## The question
+
+There is no approved treatment for West Nile virus in humans, and vaccines against related viruses can trigger antibody-dependent enhancement. Which pockets on the viral NS5 protein are the most promising targets for an antiviral drug that could work across the flavivirus family?
+
+## The data
+
+The West Nile virus NS5 protein sequence and its eighteen closest relatives found by BLAST, including dengue, Zika, yellow fever and tick-borne encephalitis viruses.
+
+## The approach
+
+1. Aligned the sequences in Jalview and built a phylogenetic tree in IQ-TREE, so each protein position could be read in its evolutionary context.
+2. Measured how fast each position evolves using Rate4Site, with the output parsed and plotted in Python.
+3. Predicted the 3D structure with AlphaFold2 through ColabFold, and kept the highest-confidence model.
+4. Mapped evolutionary rate and model confidence onto the structure in PyMOL, and predicted disordered regions with IUPred.
+5. Scored candidate binding pockets for druggability with PockDrug.
+
+## What I found
+
+Two pockets stood out, scoring well on all three criteria at once: slow evolution, high model confidence and low disorder. A drug aimed at a slowly evolving pocket should keep working for longer, and because NS5 is conserved across the family, West Nile virus works well as a prototype for a broader antiviral.
+
+<p class="todo">Placeholder: add one figure here, such as the 3D structure coloured by evolutionary rate.</p>
+
+## What I would do next
+
+<p class="todo">Placeholder: one or two sentences, for example testing the pockets experimentally or checking them in other flaviviruses.</p>
+
+## Notes
+
+This work was carried out in the CURIE programme at Florida International University, supported by NIH award R25AI170382, under the direction of Dr Jessica Liberles. The manuscript is a draft and the findings are preliminary.

@@ -29,3 +29,19 @@ Analyses of biological and clinical data, each with the question, the data, the 
 <p>Which conditions, phases and sponsors dominate UK trials, and how that has changed.</p>
 :::
 :::
+
+<h2 class="mixed">Earlier <span class="script">research</span></h2>
+
+::: {.project-list}
+::: {.project-row}
+### [Drug targets in West Nile virus](west-nile-ns5.qmd)
+<p class="meta">CURIE internship, 2024–2025 · AlphaFold2, Rate4Site, PyMOL</p>
+<p>Finding slowly evolving pockets on the NS5 protein that could anchor a broad antiviral.</p>
+:::
+
+::: {.project-row}
+### [Conserved drug pockets in coronaviruses](coronavirus-pockets.qmd)
+<p class="meta">CoronaCURE, 2024 · phylogenetics, PockDrug</p>
+<p>Which NSP12 and NSP13 pockets stay conserved as the virus evolves.</p>
+:::
+:::

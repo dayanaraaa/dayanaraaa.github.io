@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>UK clinical trials landscape – Dayanara Leyva</title>
+<title>Drug targets in West Nile virus – Dayanara Leyva</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -41,7 +41,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-c8b4ed0498f8f1ef765698ba83e89780.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-fac4ad51aa1858af2e485ee447e1fa78.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -111,7 +111,8 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">UK clinical trials landscape</h1>
+<h1 class="title">Drug targets in West Nile virus</h1>
+<p class="subtitle lead">Undergraduate research, CURIE internship, Florida International University, 2024–2025</p>
 </div>
 
 
@@ -130,33 +131,38 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="the-question" class="level2">
 <h2 data-anchor-id="the-question">The question</h2>
-<p class="todo">
-Placeholder
-</p>
+<p>There is no approved treatment for West Nile virus in humans, and vaccines against related viruses can trigger antibody-dependent enhancement. Which pockets on the viral NS5 protein are the most promising targets for an antiviral drug that could work across the flavivirus family?</p>
 </section>
 <section id="the-data" class="level2">
 <h2 data-anchor-id="the-data">The data</h2>
-<p class="todo">
-Placeholder
-</p>
+<p>The West Nile virus NS5 protein sequence and its eighteen closest relatives found by BLAST, including dengue, Zika, yellow fever and tick-borne encephalitis viruses.</p>
 </section>
 <section id="the-approach" class="level2">
 <h2 data-anchor-id="the-approach">The approach</h2>
-<p class="todo">
-Placeholder
-</p>
+<ol type="1">
+<li>Aligned the sequences in Jalview and built a phylogenetic tree in IQ-TREE, so each protein position could be read in its evolutionary context.</li>
+<li>Measured how fast each position evolves using Rate4Site, with the output parsed and plotted in Python.</li>
+<li>Predicted the 3D structure with AlphaFold2 through ColabFold, and kept the highest-confidence model.</li>
+<li>Mapped evolutionary rate and model confidence onto the structure in PyMOL, and predicted disordered regions with IUPred.</li>
+<li>Scored candidate binding pockets for druggability with PockDrug.</li>
+</ol>
 </section>
 <section id="what-i-found" class="level2">
 <h2 data-anchor-id="what-i-found">What I found</h2>
+<p>Two pockets stood out, scoring well on all three criteria at once: slow evolution, high model confidence and low disorder. A drug aimed at a slowly evolving pocket should keep working for longer, and because NS5 is conserved across the family, West Nile virus works well as a prototype for a broader antiviral.</p>
 <p class="todo">
-Placeholder
+Placeholder: add one figure here, such as the 3D structure coloured by evolutionary rate.
 </p>
 </section>
-<section id="code" class="level2">
-<h2 data-anchor-id="code">Code</h2>
+<section id="what-i-would-do-next" class="level2">
+<h2 data-anchor-id="what-i-would-do-next">What I would do next</h2>
 <p class="todo">
-Placeholder
+Placeholder: one or two sentences, for example testing the pockets experimentally or checking them in other flaviviruses.
 </p>
+</section>
+<section id="notes" class="level2">
+<h2 data-anchor-id="notes">Notes</h2>
+<p>This work was carried out in the CURIE programme at Florida International University, supported by NIH award R25AI170382, under the direction of Dr Jessica Liberles. The manuscript is a draft and the findings are preliminary.</p>
 
 
 </section>
