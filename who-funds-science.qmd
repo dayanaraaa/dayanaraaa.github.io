@@ -8,7 +8,7 @@ I'm documenting the questions I've had while exploring this field, along with th
 
 ## "Everyone says join a small biotech startup"
 
-How startups are funded, what runway means, and how to judge job security before you say yes.
+How startups are funded, what runway means, and how to judge job security.
 
 <p class="todo">Posts coming soon on LinkedIn</p>
 
@@ -20,6 +20,7 @@ Who pays the salaries at pharma companies, CROs, the NHS and government labs, an
 
 ## "Should I stay in academia?"
 
+A question every STEM student receives during their  year...
 How PhDs, research posts and fellowships are funded, and why so many contracts are fixed-term.
 
 <p class="todo">Posts coming soon on LinkedIn</p>
