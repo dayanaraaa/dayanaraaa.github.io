@@ -24,8 +24,9 @@ title: "About"
 <div class="diag">
 <svg class="line" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="2" y1="6" x2="78" y2="90"/></svg>
 <span class="dot" style="left:2%;top:6%"></span><div class="stop" style="left:2%;top:6%"><span class="year">2024</span>Undergraduate research on coronavirus drug targets, CoronaCURE, Florida International University</div>
-<span class="dot" style="left:27%;top:34%"></span><div class="stop" style="left:27%;top:34%"><span class="year">2024–25</span>CURIE research internship on West Nile virus, and teaching at Florida International University</div>
-<span class="dot" style="left:52%;top:62%"></span><div class="stop" style="left:52%;top:62%"><span class="year">2026</span>Master of Data Science (Bioinformatics), Durham University</div>
+<span class="dot" style="left:21%;top:27%"></span><div class="stop" style="left:21%;top:27%"><span class="year">2024</span>BSc in Biology, Florida International University, with a minor in Social Media Marketing and E-commerce Analytics</div>
+<span class="dot" style="left:40%;top:48%"></span><div class="stop" style="left:40%;top:48%"><span class="year">2024–25</span>CURIE research internship on West Nile virus, and teaching assistant at Florida International University</div>
+<span class="dot" style="left:59%;top:69%"></span><div class="stop" style="left:59%;top:69%"><span class="year">2026</span>Master of Data Science (Bioinformatics), Durham University</div>
 <span class="dot" style="left:78%;top:90%"></span><div class="stop" style="left:78%;top:90%"><span class="year">Next</span>A role in bioinformatics, clinical data or research analysis</div>
 </div>
 
