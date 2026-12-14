@@ -28,4 +28,4 @@ title: "About"
 
 ## CV
 
-<p class="todo">Placeholder: link to a PDF of your CV.</p>
+<p class="todo">Placeholder currentlyy.</p>
