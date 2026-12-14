@@ -28,7 +28,7 @@ Analyses of biological and clinical data, each with the question, the data, the 
 ::: {.project-list}
 ::: {.project-row}
 ### [Drug targets in West Nile virus](west-nile-ns5.qmd)
-<p class="meta">CURIE internship, 2024–2025 · AlphaFold2, Rate4Site, PyMOL</p>
+<p class="meta">CURIE internship, 2024-2025 · AlphaFold2, Rate4Site, PyMOL</p>
 <p>Finding slowly evolving pockets on the NS5 protein that could anchor a broad antiviral.</p>
 :::
 
