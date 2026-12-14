@@ -1,0 +1,31 @@
+---
+title: "About"
+---
+
+<p class="todo">Placeholder: three or four sentences on who you are, what you enjoy, and the roles you are looking for.</p>
+
+<h2 class="mixed">Skills <span class="script">&amp; tools</span></h2>
+
+<dl class="skills">
+<dt>Languages</dt>
+<dd>R, Python, SQL</dd>
+<dt>Bioinformatics</dt>
+<dd>BLAST+, SignalP, Biopython, working on an HPC cluster</dd>
+<dt>Data science</dt>
+<dd>scikit-learn, tidyverse, cross-validation design, statistical testing</dd>
+<dt>Tools</dt>
+<dd>Git and GitHub, Jupyter, Quarto</dd>
+</dl>
+
+<h2 class="mixed">My <span class="script">path</span></h2>
+
+<div class="diag">
+<svg class="line" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="2" y1="30" x2="76" y2="94"/></svg>
+<span class="dot" style="left:2%;top:30%"></span><div class="stop" style="left:2%;top:30%"><span class="year">Before</span><span class="todo">Placeholder: previous degree or role</span></div>
+<span class="dot" style="left:40%;top:62%"></span><div class="stop" style="left:40%;top:62%"><span class="year">2026</span>Master of Data Science (Bioinformatics), Durham University</div>
+<span class="dot" style="left:76%;top:94%"></span><div class="stop" style="left:76%;top:94%"><span class="year">Next</span>A role in bioinformatics, clinical data or research analysis</div>
+</div>
+
+## CV
+
+<p class="todo">Placeholder: link to a PDF of your CV.</p>

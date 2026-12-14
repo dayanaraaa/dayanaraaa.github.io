@@ -1,0 +1,82 @@
+---
+pagetitle: "Dayanara Leyva"
+page-layout: article
+---
+
+::: {.hero .column-screen}
+::: {.inner}
+<div class="hero-name-wrap">
+<p class="hero-name" role="heading" aria-level="1">Dayanara Leyva</p>
+<p class="script hero-script" aria-hidden="true">portfolio</p>
+</div>
+
+<p class="hero-line">Bioinformatics and data science graduate. I turn biological and clinical data into clear answers.</p>
+:::
+:::
+
+::: {.numbers .column-screen}
+::: {.inner}
+<h2 class="mixed">My dissertation <span class="script">in numbers</span></h2>
+
+<div class="rings">
+<figure class="ring-fig">
+<p class="big-number">5,815</p>
+<figcaption>bacterial species analysed</figcaption>
+</figure>
+<figure class="ring-fig">
+<svg class="ring" viewBox="0 0 100 100" role="img" aria-label="ROC-AUC 0.94"><circle class="track" cx="50" cy="50" r="40"/><circle class="value maroon" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="94 100"/><text x="50" y="57">0.94</text></svg>
+<figcaption>ROC-AUC, random forest</figcaption>
+</figure>
+<figure class="ring-fig">
+<svg class="ring" viewBox="0 0 100 100" role="img" aria-label="94.9 percent"><circle class="track" cx="50" cy="50" r="40"/><circle class="value olive" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="94.9 100"/><text x="50" y="57">95%</text></svg>
+<figcaption>of the top feature's variation explained by genus</figcaption>
+</figure>
+</div>
+:::
+:::
+
+<h2 class="mixed">Selected <span class="script">work</span></h2>
+
+::: {.project-list}
+::: {.project-row}
+### [Copper chaperones and phylogenetic confounding](projects/dissertation.qmd)
+<p class="meta">Master of Data Science dissertation, Durham University</p>
+<p>Machine learning on protein sequences from 5,815 bacterial species, and why the strongest features reflected ancestry rather than function.</p>
+:::
+
+::: {.project-row}
+### [Antimicrobial resistance in England](projects/amr-briefing.qmd)
+<p class="meta">Research briefing, coming soon</p>
+<p>Where resistance is rising fastest, and what it means for the NHS.</p>
+:::
+:::
+
+[All projects](projects/index.qmd)
+
+::: {.board .column-screen}
+::: {.inner}
+<h2 class="mixed">What I work <span class="script">with</span></h2>
+
+<ul class="scatter">
+<li style="--x:4%;--y:8%">R and tidyverse</li>
+<li style="--x:58%;--y:0%">Python</li>
+<li style="--x:30%;--y:24%">SQL</li>
+<li style="--x:70%;--y:30%">Machine learning</li>
+<li style="--x:2%;--y:46%">BLAST+ and Biopython</li>
+<li style="--x:44%;--y:52%">scikit-learn</li>
+<li style="--x:74%;--y:64%">HPC clusters</li>
+<li style="--x:16%;--y:76%">Git and GitHub</li>
+<li style="--x:50%;--y:86%">Clinical data</li>
+</ul>
+:::
+:::
+
+::: {.band-olive .column-screen}
+::: {.inner}
+<h2 class="mixed">Who funds <span class="script">science?</span></h2>
+
+A plain-English series on how science is paid for, for graduates weighing startups, industry, the public sector and academia.
+
+[Read the series](who-funds-science.qmd)
+:::
+:::

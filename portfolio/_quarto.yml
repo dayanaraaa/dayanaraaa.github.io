@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Dayanara Leyva"
+  site-url: "https://USERNAME.github.io"
+  search: false
+  navbar:
+    right:
+      - href: projects/index.qmd
+        text: Projects
+      - href: who-funds-science.qmd
+        text: Who funds science?
+      - href: about.qmd
+        text: About
+      - href: contact.qmd
+        text: Contact
+  page-footer:
+    left: "Dayanara Leyva, 2026"
+    right: "Built with Quarto"
+
+format:
+  html:
+    theme: [default, styles.scss]
+    toc: false
+    smooth-scroll: true
+    anchor-sections: false

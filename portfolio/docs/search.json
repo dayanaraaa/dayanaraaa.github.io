@@ -1,0 +1,247 @@
+[
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "I am looking for roles in bioinformatics, clinical data and research analysis in the UK. I would be glad to hear from you.\n\nEmail: your email\nLinkedIn: your profile link\nGitHub: your profile link"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "Placeholder: three or four sentences on who you are, what you enjoy, and the roles you are looking for."
+  },
+  {
+    "objectID": "about.html#cv",
+    "href": "about.html#cv",
+    "title": "About",
+    "section": "CV",
+    "text": "CV\n\nPlaceholder: link to a PDF of your CV."
+  },
+  {
+    "objectID": "projects/drug-target.html",
+    "href": "projects/drug-target.html",
+    "title": "Drug–target activity prediction",
+    "section": "",
+    "text": "Placeholder"
+  },
+  {
+    "objectID": "projects/drug-target.html#the-question",
+    "href": "projects/drug-target.html#the-question",
+    "title": "Drug–target activity prediction",
+    "section": "",
+    "text": "Placeholder"
+  },
+  {
+    "objectID": "projects/drug-target.html#the-data",
+    "href": "projects/drug-target.html#the-data",
+    "title": "Drug–target activity prediction",
+    "section": "The data",
+    "text": "The data\n\nPlaceholder"
+  },
+  {
+    "objectID": "projects/drug-target.html#the-approach",
+    "href": "projects/drug-target.html#the-approach",
+    "title": "Drug–target activity prediction",
+    "section": "The approach",
+    "text": "The approach\n\nPlaceholder"
+  },
+  {
+    "objectID": "projects/drug-target.html#what-i-found",
+    "href": "projects/drug-target.html#what-i-found",
+    "title": "Drug–target activity prediction",
+    "section": "What I found",
+    "text": "What I found\n\nPlaceholder"
+  },
+  {
+    "objectID": "projects/drug-target.html#code",
+    "href": "projects/drug-target.html#code",
+    "title": "Drug–target activity prediction",
+    "section": "Code",
+    "text": "Code\n\nPlaceholder"
+  },
+  {
+    "objectID": "projects/amr-briefing.html",
+    "href": "projects/amr-briefing.html",
+    "title": "Antimicrobial resistance in England",
+    "section": "",
+    "text": "Placeholder"
+  },
+  {
+    "objectID": "projects/amr-briefing.html#the-question",
+    "href": "projects/amr-briefing.html#the-question",
+    "title": "Antimicrobial resistance in England",
+    "section": "",
+    "text": "Placeholder"
+  },
+  {
+    "objectID": "projects/amr-briefing.html#the-data",
+    "href": "projects/amr-briefing.html#the-data",
+    "title": "Antimicrobial resistance in England",
+    "section": "The data",
+    "text": "The data\n\nPlaceholder"
+  },
+  {
+    "objectID": "projects/amr-briefing.html#the-approach",
+    "href": "projects/amr-briefing.html#the-approach",
+    "title": "Antimicrobial resistance in England",
+    "section": "The approach",
+    "text": "The approach\n\nPlaceholder"
+  },
+  {
+    "objectID": "projects/amr-briefing.html#what-i-found",
+    "href": "projects/amr-briefing.html#what-i-found",
+    "title": "Antimicrobial resistance in England",
+    "section": "What I found",
+    "text": "What I found\n\nPlaceholder"
+  },
+  {
+    "objectID": "projects/amr-briefing.html#code",
+    "href": "projects/amr-briefing.html#code",
+    "title": "Antimicrobial resistance in England",
+    "section": "Code",
+    "text": "Code\n\nPlaceholder"
+  },
+  {
+    "objectID": "projects/dissertation.html",
+    "href": "projects/dissertation.html",
+    "title": "Copper chaperones and phylogenetic confounding",
+    "section": "",
+    "text": "The copper enzyme NirK needs a partner protein, PCuAC, to receive its copper, yet many bacteria carry one without the other. Can features of their protein sequences predict when the two occur together?"
+  },
+  {
+    "objectID": "projects/dissertation.html#the-question",
+    "href": "projects/dissertation.html#the-question",
+    "title": "Copper chaperones and phylogenetic confounding",
+    "section": "",
+    "text": "The copper enzyme NirK needs a partner protein, PCuAC, to receive its copper, yet many bacteria carry one without the other. Can features of their protein sequences predict when the two occur together?"
+  },
+  {
+    "objectID": "projects/dissertation.html#the-data",
+    "href": "projects/dissertation.html#the-data",
+    "title": "Copper chaperones and phylogenetic confounding",
+    "section": "The data",
+    "text": "The data\nValidated NirK and PCuAC sequences from the NCBI RefSeq protein database, resolved to 5,815 bacterial species."
+  },
+  {
+    "objectID": "projects/dissertation.html#the-approach",
+    "href": "projects/dissertation.html#the-approach",
+    "title": "Copper chaperones and phylogenetic confounding",
+    "section": "The approach",
+    "text": "The approach\n\nPlaceholder: a simple pipeline figure goes here, from BLAST search to validation, features and models."
+  },
+  {
+    "objectID": "projects/dissertation.html#what-i-found",
+    "href": "projects/dissertation.html#what-i-found",
+    "title": "Copper chaperones and phylogenetic confounding",
+    "section": "What I found",
+    "text": "What I found\n\n\n\n0.94\n\n\nROC-AUC for predicting PCuAC from NirK features\n\n\n\n\n0.55\n\n\nF1 with whole genera held out (inner ring: 0.21 baseline)\n\n\n\n\n95%\n\n\nof the top feature’s variation explained by genus\n\n\n\nThe model worked, but its favourite feature mostly tracked ancestry. A feature can look important while only reflecting shared lineage, and the signal that survives held-out genera is the honest result."
+  },
+  {
+    "objectID": "projects/dissertation.html#what-i-would-do-next",
+    "href": "projects/dissertation.html#what-i-would-do-next",
+    "title": "Copper chaperones and phylogenetic confounding",
+    "section": "What I would do next",
+    "text": "What I would do next\n\nPlaceholder: two or three sentences."
+  },
+  {
+    "objectID": "projects/dissertation.html#code",
+    "href": "projects/dissertation.html#code",
+    "title": "Copper chaperones and phylogenetic confounding",
+    "section": "Code",
+    "text": "Code\n\nPlaceholder: link to the GitHub repository."
+  },
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Analyses of biological and clinical data, each with the question, the data, the approach and the code.\n\n\nCopper chaperones and phylogenetic confounding\n\nMaster of Data Science dissertation · Python, R, BLAST, scikit-learn\n\n\nCan protein sequence features predict whether two copper proteins occur together across bacteria?\n\n\n\nAntimicrobial resistance in England\n\nResearch briefing · R, public health data · coming soon\n\n\nA two-page brief on where resistance is rising, built from UKHSA and Fingertips data.\n\n\n\nDrug–target activity prediction\n\nCheminformatics · Python, RDKit · in progress\n\n\nPredicting compound activity from ChEMBL, comparing random and scaffold splits.\n\n\n\nUK clinical trials landscape\n\nClinical data · R, SQL · coming soon\n\n\nWhich conditions, phases and sponsors dominate UK trials, and how that has changed."
+  },
+  {
+    "objectID": "projects/clinical-trials.html",
+    "href": "projects/clinical-trials.html",
+    "title": "UK clinical trials landscape",
+    "section": "",
+    "text": "Placeholder"
+  },
+  {
+    "objectID": "projects/clinical-trials.html#the-question",
+    "href": "projects/clinical-trials.html#the-question",
+    "title": "UK clinical trials landscape",
+    "section": "",
+    "text": "Placeholder"
+  },
+  {
+    "objectID": "projects/clinical-trials.html#the-data",
+    "href": "projects/clinical-trials.html#the-data",
+    "title": "UK clinical trials landscape",
+    "section": "The data",
+    "text": "The data\n\nPlaceholder"
+  },
+  {
+    "objectID": "projects/clinical-trials.html#the-approach",
+    "href": "projects/clinical-trials.html#the-approach",
+    "title": "UK clinical trials landscape",
+    "section": "The approach",
+    "text": "The approach\n\nPlaceholder"
+  },
+  {
+    "objectID": "projects/clinical-trials.html#what-i-found",
+    "href": "projects/clinical-trials.html#what-i-found",
+    "title": "UK clinical trials landscape",
+    "section": "What I found",
+    "text": "What I found\n\nPlaceholder"
+  },
+  {
+    "objectID": "projects/clinical-trials.html#code",
+    "href": "projects/clinical-trials.html#code",
+    "title": "UK clinical trials landscape",
+    "section": "Code",
+    "text": "Code\n\nPlaceholder"
+  },
+  {
+    "objectID": "who-funds-science.html",
+    "href": "who-funds-science.html",
+    "title": "Who funds science?",
+    "section": "",
+    "text": "Short, plain-English posts on how science is paid for, and what that means for your career. Pick the question you are asking."
+  },
+  {
+    "objectID": "who-funds-science.html#everyone-says-join-a-small-biotech-startup",
+    "href": "who-funds-science.html#everyone-says-join-a-small-biotech-startup",
+    "title": "Who funds science?",
+    "section": "“Everyone says join a small biotech startup”",
+    "text": "“Everyone says join a small biotech startup”\nHow startups are funded, what runway means, and how to judge job security before you say yes.\n\nPosts coming soon on LinkedIn"
+  },
+  {
+    "objectID": "who-funds-science.html#should-i-do-a-year-in-industry-or-the-public-sector",
+    "href": "who-funds-science.html#should-i-do-a-year-in-industry-or-the-public-sector",
+    "title": "Who funds science?",
+    "section": "“Should I do a year in industry or the public sector?”",
+    "text": "“Should I do a year in industry or the public sector?”\nWho pays the salaries at pharma companies, CROs, the NHS and government labs, and how that shapes each job.\n\nPosts coming soon on LinkedIn"
+  },
+  {
+    "objectID": "who-funds-science.html#should-i-stay-in-academia",
+    "href": "who-funds-science.html#should-i-stay-in-academia",
+    "title": "Who funds science?",
+    "section": "“Should I stay in academia?”",
+    "text": "“Should I stay in academia?”\nHow PhDs, research posts and fellowships are funded, and why so many contracts are fixed-term.\n\nPosts coming soon on LinkedIn"
+  },
+  {
+    "objectID": "who-funds-science.html#funding-101",
+    "href": "who-funds-science.html#funding-101",
+    "title": "Who funds science?",
+    "section": "Funding 101",
+    "text": "Funding 101\nGrants, angel investors, venture capital, pre-seed and bootstrapping, explained in one place.\n\nPosts coming soon on LinkedIn"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Dayanara Leyva",
+    "section": "",
+    "text": "Dayanara Leyva\n\n\nportfolio\n\n\n\nBioinformatics and data science graduate. I turn biological and clinical data into clear answers.\n\n\n\n\n\n\nMy dissertation in numbers\n\n\n\n\n5,815\n\n\nbacterial species analysed\n\n\n\n\n0.94\n\n\nROC-AUC, random forest\n\n\n\n\n95%\n\n\nof the top feature’s variation explained by genus\n\n\n\n\n\n\nSelected work\n\n\n\nCopper chaperones and phylogenetic confounding\n\nMaster of Data Science dissertation, Durham University\n\n\nMachine learning on protein sequences from 5,815 bacterial species, and why the strongest features reflected ancestry rather than function.\n\n\n\nAntimicrobial resistance in England\n\nResearch briefing, coming soon\n\n\nWhere resistance is rising fastest, and what it means for the NHS.\n\n\n\nAll projects\n\n\n\nWhat I work with\n\n\n\nR and tidyverse\n\n\nPython\n\n\nSQL\n\n\nMachine learning\n\n\nBLAST+ and Biopython\n\n\nscikit-learn\n\n\nHPC clusters\n\n\nGit and GitHub\n\n\nClinical data\n\n\n\n\n\n\n\nWho funds science?\n\nA plain-English series on how science is paid for, for graduates weighing startups, industry, the public sector and academia.\nRead the series"
+  }
+]

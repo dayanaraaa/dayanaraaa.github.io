@@ -1,0 +1,31 @@
+---
+title: "Projects"
+---
+
+Analyses of biological and clinical data, each with the question, the data, the approach and the code.
+
+::: {.project-list}
+::: {.project-row}
+### [Copper chaperones and phylogenetic confounding](dissertation.qmd)
+<p class="meta">Master of Data Science dissertation · Python, R, BLAST, scikit-learn</p>
+<p>Can protein sequence features predict whether two copper proteins occur together across bacteria?</p>
+:::
+
+::: {.project-row}
+### [Antimicrobial resistance in England](amr-briefing.qmd)
+<p class="meta">Research briefing · R, public health data · coming soon</p>
+<p>A two-page brief on where resistance is rising, built from UKHSA and Fingertips data.</p>
+:::
+
+::: {.project-row}
+### [Drug–target activity prediction](drug-target.qmd)
+<p class="meta">Cheminformatics · Python, RDKit · in progress</p>
+<p>Predicting compound activity from ChEMBL, comparing random and scaffold splits.</p>
+:::
+
+::: {.project-row}
+### [UK clinical trials landscape](clinical-trials.qmd)
+<p class="meta">Clinical data · R, SQL · coming soon</p>
+<p>Which conditions, phases and sponsors dominate UK trials, and how that has changed.</p>
+:::
+:::
