@@ -1,10 +1,12 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - .nojekyll
 
 website:
   title: "Dayanara Leyva"
-  site-url: "https://USERNAME.github.io"
+  site-url: "https://dayanaraaa.github.io"
   search: false
   navbar:
     right:
@@ -26,3 +28,7 @@ format:
     toc: false
     smooth-scroll: true
     anchor-sections: false
+    # Asks search engines not to list the site. Delete these two lines
+    # and run quarto render when you are ready to be found.
+    include-in-header:
+      text: '<meta name="robots" content="noindex, nofollow">'
