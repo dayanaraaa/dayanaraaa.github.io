@@ -1,2 +1,4 @@
-/.quarto/
-**/*.quarto_ipynb
+.env
+.env.*
+.DS_Store
+.quarto/
