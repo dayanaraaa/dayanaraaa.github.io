@@ -23,13 +23,6 @@ Analyses of biological and clinical data, each with the question, the data, the 
 <p>Predicting compound activity from ChEMBL, comparing random and scaffold splits.</p>
 :::
 
-::: {.project-row}
-### [UK clinical trials landscape](clinical-trials.qmd)
-<p class="meta">Clinical data · R, SQL · coming soon</p>
-<p>Which conditions, phases and sponsors dominate UK trials, and how that has changed.</p>
-:::
-:::
-
 <h2 class="mixed">Earlier <span class="script">research</span></h2>
 
 ::: {.project-list}
