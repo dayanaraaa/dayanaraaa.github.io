@@ -23,11 +23,11 @@ The West Nile virus NS5 protein sequence and its eighteen closest relatives foun
 
 Two pockets stood out, scoring well on all three criteria at once: slow evolution, high model confidence and low disorder. A drug aimed at a slowly evolving pocket should keep working for longer, and because NS5 is conserved across the family, West Nile virus works well as a prototype for a broader antiviral.
 
-<p class="todo">Placeholder: add one figure here, such as the 3D structure coloured by evolutionary rate.</p>
+<p class="todo">To add: a figure of the 3D structure coloured by evolutionary rate.</p>
 
 ## What I would do next
 
-<p class="todo">Placeholder: one or two sentences, for example testing the pockets experimentally or checking them in other flaviviruses.</p>
+<p class="todo">To write: next steps, such as testing the pockets experimentally or checking them in other flaviviruses.</p>
 
 ## Notes
 

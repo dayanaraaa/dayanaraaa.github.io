@@ -7,39 +7,18 @@
     "text": "I kept hearing the same advice from different directions. Join a small biotech. Do a year in industry. Stay in academia. Nobody explained who actually pays for any of it, so I started looking into it myself.\nThese are my notes as I go. I’m not an expert and this isn’t advice, it’s just what I’ve found while trying to break into the field, written down in case it saves someone else the same digging. I post the short version on LinkedIn."
   },
   {
-    "objectID": "who-funds-science.html#everyone-says-join-a-small-biotech-startup",
-    "href": "who-funds-science.html#everyone-says-join-a-small-biotech-startup",
-    "title": "Who funds science?",
-    "section": "“Everyone says join a small biotech startup”",
-    "text": "“Everyone says join a small biotech startup”\nSo I looked up where a startup’s money actually comes from, what people mean by runway, and what that means for a job there.\n\nPosts coming soon on LinkedIn"
-  },
-  {
-    "objectID": "who-funds-science.html#should-i-do-a-year-in-industry-or-the-public-sector",
-    "href": "who-funds-science.html#should-i-do-a-year-in-industry-or-the-public-sector",
-    "title": "Who funds science?",
-    "section": "“Should I do a year in industry or the public sector?”",
-    "text": "“Should I do a year in industry or the public sector?”\nWho pays the salaries at pharma companies, CROs, the NHS and government labs, and how that changes what the job is like day to day.\n\nPosts coming soon on LinkedIn"
-  },
-  {
-    "objectID": "who-funds-science.html#should-i-stay-in-academia",
-    "href": "who-funds-science.html#should-i-stay-in-academia",
-    "title": "Who funds science?",
-    "section": "“Should I stay in academia?”",
-    "text": "“Should I stay in academia?”\nThe question every STEM student gets asked in their final year. I wanted to know how PhDs, research posts and fellowships are actually funded, and why so many contracts run out after three years.\n\nPosts coming soon on LinkedIn"
-  },
-  {
     "objectID": "who-funds-science.html#funding-101",
     "href": "who-funds-science.html#funding-101",
     "title": "Who funds science?",
     "section": "Funding 101",
-    "text": "Funding 101\nThe bits I had to look up first: grants, angel investors, venture capital, pre-seed, and what bootstrapping means.\n\nPosts coming soon on LinkedIn"
+    "text": "Funding 101\nThe bits I had to look up first: grants, angel investors, venture capital, pre-seed, and what bootstrapping means.\n\nFirst post in progress: grants vs equity."
   },
   {
-    "objectID": "who-funds-science.html#still-working-out",
-    "href": "who-funds-science.html#still-working-out",
+    "objectID": "who-funds-science.html#later-topics",
+    "href": "who-funds-science.html#later-topics",
     "title": "Who funds science?",
-    "section": "Still working out",
-    "text": "Still working out\n\nPlaceholder: questions you haven’t answered yet. This is a good section to keep, because open questions make the page feel honest and give you things to post about."
+    "section": "Later topics",
+    "text": "Later topics\n\n“Everyone says join a small biotech startup”\nWhere a startup’s money actually comes from, what people mean by runway, and what that means for a job there.\n\n\n“Should I do a year in industry or the public sector?”\nWho pays the salaries at pharma companies, CROs, the NHS and government labs, and how that changes what the job is like day to day.\n\n\n“Should I stay in academia?”\nThe question every STEM student gets asked in their final year. How PhDs, research posts and fellowships are actually funded, and why so many contracts run out after three years.\n\n\nStill working out\n\nQuestions I haven’t answered yet will go here as they come up."
   },
   {
     "objectID": "index.html",
@@ -47,6 +26,132 @@
     "title": "Dayanara Leyva",
     "section": "",
     "text": "Dayanara Leyva\n\n\nportfolio\n\n\n\nBioinformatics and data science graduate. I turn biological and clinical data into clear answers.\n\n\n\n\n\n\nMy dissertation in numbers\n\n\n\n\n5,815\n\n\nbacterial species analysed\n\n\n\n\n0.94\n\n\nROC-AUC, random forest\n\n\n\n\n95%\n\n\nof the top feature’s variation explained by genus\n\n\n\n\n\n\nSelected work\n\n\n\nCopper chaperones and phylogenetic confounding\n\nMaster of Data Science dissertation, Durham University\n\n\nMachine learning on protein sequences from 5,815 bacterial species, and why the strongest features reflected ancestry rather than function.\n\n\n\nAntimicrobial resistance in England\n\nResearch briefing, coming soon\n\n\nWhere resistance is rising fastest, and what it means for the NHS.\n\n\n\nAll projects\n\n\n\nWhat I work with\n\n\n\nR and tidyverse\n\n\nPython\n\n\nSQL\n\n\nMachine learning\n\n\nBLAST+ and Biopython\n\n\nscikit-learn\n\n\nHPC clusters\n\n\nGit and GitHub\n\n\nClinical data\n\n\n\n\n\n\n\nWho funds science?\n\nA plain-English series on how science is paid for, for graduates weighing startups, industry, the public sector and academia.\nRead the series"
+  },
+  {
+    "objectID": "projects/coronavirus-pockets.html",
+    "href": "projects/coronavirus-pockets.html",
+    "title": "Conserved drug pockets in coronaviruses",
+    "section": "",
+    "text": "Coronaviruses evolve quickly, so a drug aimed at a fast-changing part of the virus soon stops working. Which pockets on the viral proteins NSP12 and NSP13 are conserved enough across strains to make durable drug targets?"
+  },
+  {
+    "objectID": "projects/coronavirus-pockets.html#the-question",
+    "href": "projects/coronavirus-pockets.html#the-question",
+    "title": "Conserved drug pockets in coronaviruses",
+    "section": "",
+    "text": "Coronaviruses evolve quickly, so a drug aimed at a fast-changing part of the virus soon stops working. Which pockets on the viral proteins NSP12 and NSP13 are conserved enough across strains to make durable drug targets?"
+  },
+  {
+    "objectID": "projects/coronavirus-pockets.html#the-data",
+    "href": "projects/coronavirus-pockets.html#the-data",
+    "title": "Conserved drug pockets in coronaviruses",
+    "section": "The data",
+    "text": "The data\nNSP12 and NSP13 protein sequences from across the coronavirus family, covering the human, bovine, MERS and SARS groups."
+  },
+  {
+    "objectID": "projects/coronavirus-pockets.html#the-approach",
+    "href": "projects/coronavirus-pockets.html#the-approach",
+    "title": "Conserved drug pockets in coronaviruses",
+    "section": "The approach",
+    "text": "The approach\nBuilt alignments and evolutionary trees for both proteins, scored how conserved each position is, then assessed candidate pockets for druggability with PockDrug."
+  },
+  {
+    "objectID": "projects/coronavirus-pockets.html#what-i-found",
+    "href": "projects/coronavirus-pockets.html#what-i-found",
+    "title": "Conserved drug pockets in coronaviruses",
+    "section": "What I found",
+    "text": "What I found\nThe top four NSP12 pockets scored between 0.89 and 0.96 for druggability, and sat in highly conserved regions. Because NSP12 works near the catalytic core of the virus, these slow-changing pockets are good candidates for a drug that stays effective as the virus evolves.\n\nTo add: a figure, such as the tree or a pocket structure."
+  },
+  {
+    "objectID": "projects/coronavirus-pockets.html#notes",
+    "href": "projects/coronavirus-pockets.html#notes",
+    "title": "Conserved drug pockets in coronaviruses",
+    "section": "Notes",
+    "text": "Notes\nTeam project with Jasmine Quiroz, Julianna Santiago and Paige Manuel, in the CoronaCURE course at Florida International University."
+  },
+  {
+    "objectID": "projects/clinical-trials.html",
+    "href": "projects/clinical-trials.html",
+    "title": "Why UK clinical trials stop early",
+    "section": "",
+    "text": "Most trials that start never make the news when they stop. I wanted to know how often UK trials are stopped before they finish, which kinds of trial are most at risk, and whether trials run by companies stop for different reasons from those run by universities and the NHS."
+  },
+  {
+    "objectID": "projects/clinical-trials.html#the-question",
+    "href": "projects/clinical-trials.html#the-question",
+    "title": "Why UK clinical trials stop early",
+    "section": "",
+    "text": "Most trials that start never make the news when they stop. I wanted to know how often UK trials are stopped before they finish, which kinds of trial are most at risk, and whether trials run by companies stop for different reasons from those run by universities and the NHS."
+  },
+  {
+    "objectID": "projects/clinical-trials.html#the-data",
+    "href": "projects/clinical-trials.html#the-data",
+    "title": "Why UK clinical trials stop early",
+    "section": "The data",
+    "text": "The data\nEvery interventional trial with at least one UK site on ClinicalTrials.gov, downloaded through its public API in December 2026: 22,898 trials. For the stopping analysis I kept the 12,397 that started between 2005 and 2019 and have since closed, so that recent trials still running don’t skew the results."
+  },
+  {
+    "objectID": "projects/clinical-trials.html#the-approach",
+    "href": "projects/clinical-trials.html#the-approach",
+    "title": "Why UK clinical trials stop early",
+    "section": "The approach",
+    "text": "The approach\n\nDownloaded the records in pages of 1,000 from the ClinicalTrials.gov API v2 with Python.\nFlattened the nested JSON into one row per trial: status, phase, lead sponsor, start year, disease terms and the free-text reason for stopping.\nCounted a trial as stopped early if its status is terminated or withdrawn.\nGrouped trials into 13 disease areas using the MeSH terms the registry attaches to each one. A trial can fall in more than one area.\nSorted the free-text stopping reasons into six groups with simple keyword rules, then checked samples by hand."
+  },
+  {
+    "objectID": "projects/clinical-trials.html#what-i-found",
+    "href": "projects/clinical-trials.html#what-i-found",
+    "title": "Why UK clinical trials stop early",
+    "section": "What I found",
+    "text": "What I found\n\nThe number of new academic and NHS trials fell by a third in 2020 and had not recovered by 2025. Industry trials dipped and bounced back within a year. Some recent trials are registered late, so the last year or two may be slightly undercounted.\n\nAbout one in seven finished trials (15%) was stopped early. Combined phase 1/2 trials stopped most often, at 28%. These are often early cancer studies where a drug is dropped as soon as the first results look weak.\n\nCancer trials were the most likely to stop (19%) and infection trials the least (11%), but most disease areas sit within a few points of the average.\n\nThe clearest difference is in why trials stop. Industry trials stopped more often overall (17% against 11%), but half of those stops were for safety, lack of benefit or a business decision. Academic and NHS trials stopped mainly because they couldn’t recruit enough patients: 40% of their stops, twice the industry rate.\nWhat this means: recruitment is the biggest avoidable reason UK trials fail, especially outside industry. Better feasibility checks and site selection before a trial opens, which rely on exactly this kind of registry data, could save many of them."
+  },
+  {
+    "objectID": "projects/clinical-trials.html#why-the-analysis-stops-at-2019",
+    "href": "projects/clinical-trials.html#why-the-analysis-stops-at-2019",
+    "title": "Why UK clinical trials stop early",
+    "section": "Why the analysis stops at 2019",
+    "text": "Why the analysis stops at 2019\nThe stop-rate charts only include trials that started by the end of 2019. Most trials that started more recently are still running: only about a third of those that started in 2024 have closed. Their stop rate would be based on a small slice of early endings that isn’t representative.\n2019 is a judgement call, and it sits on the edge of the pandemic. Among closed trials, 13 to 16% were stopped early each year from 2012 to 2018. That jumped to 21% for trials that started in 2019 and 24% for 2020, because many were still recruiting when COVID-19 arrived. I kept 2019 in so the analysis includes that disruption. Ending at 2018 instead gives a slightly lower overall rate (14% rather than 15%), and every other finding stays the same."
+  },
+  {
+    "objectID": "projects/clinical-trials.html#limitations",
+    "href": "projects/clinical-trials.html#limitations",
+    "title": "Why UK clinical trials stop early",
+    "section": "Limitations",
+    "text": "Limitations\n\nThe stopping reasons are free text written by each sponsor. My keyword rules put about one in six into “Other”, and 13% of stopped trials gave no reason.\nMultinational trials count if they have a single UK site, so this covers trials run in the UK, not only UK-led ones.\nStatuses are self-reported and not always kept up to date. Trials with an unknown status were left out."
+  },
+  {
+    "objectID": "projects/clinical-trials.html#code",
+    "href": "projects/clinical-trials.html#code",
+    "title": "Why UK clinical trials stop early",
+    "section": "Code",
+    "text": "Code\nThe three scripts (download, clean, chart) are on GitHub. They run in about two minutes with pandas, requests and matplotlib."
+  },
+  {
+    "objectID": "projects/drug-target.html",
+    "href": "projects/drug-target.html",
+    "title": "Drug-target activity prediction",
+    "section": "",
+    "text": "In progress. Predicting whether compounds are active against a drug target using ChEMBL data, and comparing random and scaffold splits to see how much a model’s score depends on how the data is split.\n\nTo add when it’s done: the question, the data, how I analysed it, what I found and a link to the code."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "I am looking for roles in bioinformatics, clinical data and research analysis in the UK. I would be glad to hear from you.\n\nEmail: upon request\nLinkedIn: linkedin.com/in/daleyva\nGitHub: github.com/dayanaraaa"
+  },
+  {
+    "objectID": "projects/amr-briefing.html",
+    "href": "projects/amr-briefing.html",
+    "title": "Antimicrobial resistance in England",
+    "section": "",
+    "text": "In progress. A short research briefing on where antimicrobial resistance is rising in England, built from UKHSA and Fingertips data.\n\nTo add when it’s done: the question, the data, how I analysed it, what I found and a link to the code."
+  },
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Analyses of biological and clinical data, each with the question, the data, the approach and the code.\n\n\nCopper chaperones and phylogenetic confounding\n\nMaster of Data Science dissertation · Python, R, BLAST, scikit-learn\n\n\nCan protein sequence features predict whether two copper proteins occur together across bacteria?\n\n\n\nAntimicrobial resistance in England\n\nResearch briefing · R, public health data · coming soon\n\n\nA two-page brief on where resistance is rising, built from UKHSA and Fingertips data.\n\n\n\nDrug-target activity prediction\n\nCheminformatics · Python, RDKit · in progress\n\n\nPredicting compound activity from ChEMBL, comparing random and scaffold splits.\n\n\n\nWhy UK clinical trials stop early\n\nClinical data · Python, pandas, ClinicalTrials.gov API\n\n\nHow often 12,000 UK trials were stopped before finishing, and why industry and NHS trials stop for different reasons.\n\n\n\n\nEarlier research\n\n\n\nDrug targets in West Nile virus\n\nCURIE internship, 2024-2025 · AlphaFold2, Rate4Site, PyMOL\n\n\nFinding slowly evolving pockets on the NS5 protein that could anchor a broad antiviral.\n\n\n\nConserved drug pockets in coronaviruses\n\nCoronaCURE, 2024 · phylogenetics, PockDrug\n\n\nWhich NSP12 and NSP13 pockets stay conserved as the virus evolves."
   },
   {
     "objectID": "projects/dissertation.html",
@@ -74,7 +179,7 @@
     "href": "projects/dissertation.html#the-approach",
     "title": "Copper chaperones and phylogenetic confounding",
     "section": "The approach",
-    "text": "The approach\n\nPlaceholder: a simple pipeline figure goes here, from BLAST search to validation, features and models."
+    "text": "The approach\n\nTo add: a simple pipeline figure, from BLAST search to validation, features and models."
   },
   {
     "objectID": "projects/dissertation.html#what-i-found",
@@ -88,112 +193,14 @@
     "href": "projects/dissertation.html#what-i-would-do-next",
     "title": "Copper chaperones and phylogenetic confounding",
     "section": "What I would do next",
-    "text": "What I would do next\n\nPlaceholder: two or three sentences."
+    "text": "What I would do next\n\nTo write: what I would try next."
   },
   {
     "objectID": "projects/dissertation.html#code",
     "href": "projects/dissertation.html#code",
     "title": "Copper chaperones and phylogenetic confounding",
     "section": "Code",
-    "text": "Code\n\nPlaceholder: link to the GitHub repository."
-  },
-  {
-    "objectID": "projects/drug-target.html",
-    "href": "projects/drug-target.html",
-    "title": "Drug-target activity prediction",
-    "section": "",
-    "text": "Placeholder"
-  },
-  {
-    "objectID": "projects/drug-target.html#the-question",
-    "href": "projects/drug-target.html#the-question",
-    "title": "Drug-target activity prediction",
-    "section": "",
-    "text": "Placeholder"
-  },
-  {
-    "objectID": "projects/drug-target.html#the-data",
-    "href": "projects/drug-target.html#the-data",
-    "title": "Drug-target activity prediction",
-    "section": "The data",
-    "text": "The data\n\nPlaceholder"
-  },
-  {
-    "objectID": "projects/drug-target.html#the-approach",
-    "href": "projects/drug-target.html#the-approach",
-    "title": "Drug-target activity prediction",
-    "section": "The approach",
-    "text": "The approach\n\nPlaceholder"
-  },
-  {
-    "objectID": "projects/drug-target.html#what-i-found",
-    "href": "projects/drug-target.html#what-i-found",
-    "title": "Drug-target activity prediction",
-    "section": "What I found",
-    "text": "What I found\n\nPlaceholder"
-  },
-  {
-    "objectID": "projects/drug-target.html#code",
-    "href": "projects/drug-target.html#code",
-    "title": "Drug-target activity prediction",
-    "section": "Code",
-    "text": "Code\n\nPlaceholder"
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
-    "section": "",
-    "text": "I am looking for roles in bioinformatics, clinical data and research analysis in the UK. I would be glad to hear from you.\n\nEmail: Upon request.\nLinkedIn: https://www.linkedin.com/in/daleyva/\nGitHub: https://github.com/dayanaraaa"
-  },
-  {
-    "objectID": "projects/amr-briefing.html",
-    "href": "projects/amr-briefing.html",
-    "title": "Antimicrobial resistance in England",
-    "section": "",
-    "text": "Placeholder"
-  },
-  {
-    "objectID": "projects/amr-briefing.html#the-question",
-    "href": "projects/amr-briefing.html#the-question",
-    "title": "Antimicrobial resistance in England",
-    "section": "",
-    "text": "Placeholder"
-  },
-  {
-    "objectID": "projects/amr-briefing.html#the-data",
-    "href": "projects/amr-briefing.html#the-data",
-    "title": "Antimicrobial resistance in England",
-    "section": "The data",
-    "text": "The data\n\nPlaceholder"
-  },
-  {
-    "objectID": "projects/amr-briefing.html#the-approach",
-    "href": "projects/amr-briefing.html#the-approach",
-    "title": "Antimicrobial resistance in England",
-    "section": "The approach",
-    "text": "The approach\n\nPlaceholder"
-  },
-  {
-    "objectID": "projects/amr-briefing.html#what-i-found",
-    "href": "projects/amr-briefing.html#what-i-found",
-    "title": "Antimicrobial resistance in England",
-    "section": "What I found",
-    "text": "What I found\n\nPlaceholder"
-  },
-  {
-    "objectID": "projects/amr-briefing.html#code",
-    "href": "projects/amr-briefing.html#code",
-    "title": "Antimicrobial resistance in England",
-    "section": "Code",
-    "text": "Code\n\nPlaceholder"
-  },
-  {
-    "objectID": "projects/index.html",
-    "href": "projects/index.html",
-    "title": "Projects",
-    "section": "",
-    "text": "Analyses of biological and clinical data, each with the question, the data, the approach and the code.\n\n\nCopper chaperones and phylogenetic confounding\n\nMaster of Data Science dissertation · Python, R, BLAST, scikit-learn\n\n\nCan protein sequence features predict whether two copper proteins occur together across bacteria?\n\n\n\nAntimicrobial resistance in England\n\nResearch briefing · R, public health data · coming soon\n\n\nA two-page brief on where resistance is rising, built from UKHSA and Fingertips data.\n\n\n\nDrug-target activity prediction\n\nCheminformatics · Python, RDKit · in progress\n\n\nPredicting compound activity from ChEMBL, comparing random and scaffold splits.\n\n\n\nEarlier research\n\n\n\nDrug targets in West Nile virus\n\nCURIE internship, 2024-2025 · AlphaFold2, Rate4Site, PyMOL\n\n\nFinding slowly evolving pockets on the NS5 protein that could anchor a broad antiviral.\n\n\n\nConserved drug pockets in coronaviruses\n\nCoronaCURE, 2024 · phylogenetics, PockDrug\n\n\nWhich NSP12 and NSP13 pockets stay conserved as the virus evolves."
+    "text": "Code\n\nTo add: a link to the GitHub repository."
   },
   {
     "objectID": "projects/west-nile-ns5.html",
@@ -228,14 +235,14 @@
     "href": "projects/west-nile-ns5.html#what-i-found",
     "title": "Drug targets in West Nile virus",
     "section": "What I found",
-    "text": "What I found\nTwo pockets stood out, scoring well on all three criteria at once: slow evolution, high model confidence and low disorder. A drug aimed at a slowly evolving pocket should keep working for longer, and because NS5 is conserved across the family, West Nile virus works well as a prototype for a broader antiviral.\n\nPlaceholder: add one figure here, such as the 3D structure coloured by evolutionary rate."
+    "text": "What I found\nTwo pockets stood out, scoring well on all three criteria at once: slow evolution, high model confidence and low disorder. A drug aimed at a slowly evolving pocket should keep working for longer, and because NS5 is conserved across the family, West Nile virus works well as a prototype for a broader antiviral.\n\nTo add: a figure of the 3D structure coloured by evolutionary rate."
   },
   {
     "objectID": "projects/west-nile-ns5.html#what-i-would-do-next",
     "href": "projects/west-nile-ns5.html#what-i-would-do-next",
     "title": "Drug targets in West Nile virus",
     "section": "What I would do next",
-    "text": "What I would do next\n\nPlaceholder: one or two sentences, for example testing the pockets experimentally or checking them in other flaviviruses."
+    "text": "What I would do next\n\nTo write: next steps, such as testing the pockets experimentally or checking them in other flaviviruses."
   },
   {
     "objectID": "projects/west-nile-ns5.html#notes",
@@ -249,13 +256,13 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "Placeholder: three or four sentences on who you are, what you enjoy, and the roles you are looking for."
+    "text": "To write: a few sentences on who I am, what I enjoy and the roles I’m looking for."
   },
   {
     "objectID": "about.html#cv",
     "href": "about.html#cv",
     "title": "About",
     "section": "CV",
-    "text": "CV\n\nPlaceholder: link to a PDF of your CV."
+    "text": "CV\n\nTo add: a link to my CV as a PDF."
   }
 ]

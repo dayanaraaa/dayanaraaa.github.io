@@ -6,30 +6,26 @@ I kept hearing the same advice from different directions. Join a small biotech. 
 
 These are my notes as I go. I'm not an expert and this isn't advice, it's just what I've found while trying to break into the field, written down in case it saves someone else the same digging. I post the short version on LinkedIn.
 
-## "Everyone says join a small biotech startup"
-
-So I looked up where a startup's money actually comes from, what people mean by runway, and what that means for a job there.
-
-<p class="todo">Posts coming soon on LinkedIn</p>
-
-## "Should I do a year in industry or the public sector?"
-
-Who pays the salaries at pharma companies, CROs, the NHS and government labs, and how that changes what the job is like day to day.
-
-<p class="todo">Posts coming soon on LinkedIn</p>
-
-## "Should I stay in academia?"
-
-The question every STEM student gets asked in their final year. I wanted to know how PhDs, research posts and fellowships are actually funded, and why so many contracts run out after three years.
-
-<p class="todo">Posts coming soon on LinkedIn</p>
-
 ## Funding 101
 
 The bits I had to look up first: grants, angel investors, venture capital, pre-seed, and what bootstrapping means.
 
-<p class="todo">Posts coming soon on LinkedIn</p>
+<p class="todo">First post in progress: grants vs equity.</p>
 
-## Still working out
+## Later topics
 
-<p class="todo">Placeholder: questions you haven't answered yet. This is a good section to keep, because open questions make the page feel honest and give you things to post about.</p>
+### "Everyone says join a small biotech startup"
+
+Where a startup's money actually comes from, what people mean by runway, and what that means for a job there.
+
+### "Should I do a year in industry or the public sector?"
+
+Who pays the salaries at pharma companies, CROs, the NHS and government labs, and how that changes what the job is like day to day.
+
+### "Should I stay in academia?"
+
+The question every STEM student gets asked in their final year. How PhDs, research posts and fellowships are actually funded, and why so many contracts run out after three years.
+
+### Still working out
+
+<p class="todo">Questions I haven't answered yet will go here as they come up.</p>

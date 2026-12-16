@@ -13,7 +13,7 @@ Validated NirK and PCuAC sequences from the NCBI RefSeq protein database, resolv
 
 ## The approach
 
-<p class="todo">Placeholder: a simple pipeline figure goes here, from BLAST search to validation, features and models.</p>
+<p class="todo">To add: a simple pipeline figure, from BLAST search to validation, features and models.</p>
 
 ## What I found
 
@@ -36,8 +36,8 @@ The model worked, but its favourite feature mostly tracked ancestry. A feature c
 
 ## What I would do next
 
-<p class="todo">Placeholder: two or three sentences.</p>
+<p class="todo">To write: what I would try next.</p>
 
 ## Code
 
-<p class="todo">Placeholder: link to the GitHub repository.</p>
+<p class="todo">To add: a link to the GitHub repository.</p>

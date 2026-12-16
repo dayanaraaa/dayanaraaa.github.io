@@ -1,0 +1,26 @@
+---
+title: "Conserved drug pockets in coronaviruses"
+subtitle: "Undergraduate research, CoronaCURE, Florida International University, 2024"
+---
+
+## The question
+
+Coronaviruses evolve quickly, so a drug aimed at a fast-changing part of the virus soon stops working. Which pockets on the viral proteins NSP12 and NSP13 are conserved enough across strains to make durable drug targets?
+
+## The data
+
+NSP12 and NSP13 protein sequences from across the coronavirus family, covering the human, bovine, MERS and SARS groups.
+
+## The approach
+
+Built alignments and evolutionary trees for both proteins, scored how conserved each position is, then assessed candidate pockets for druggability with PockDrug.
+
+## What I found
+
+The top four NSP12 pockets scored between 0.89 and 0.96 for druggability, and sat in highly conserved regions. Because NSP12 works near the catalytic core of the virus, these slow-changing pockets are good candidates for a drug that stays effective as the virus evolves.
+
+<p class="todo">To add: a figure, such as the tree or a pocket structure.</p>
+
+## Notes
+
+Team project with Jasmine Quiroz, Julianna Santiago and Paige Manuel, in the CoronaCURE course at Florida International University.

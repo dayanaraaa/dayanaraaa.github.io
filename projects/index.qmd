@@ -23,6 +23,13 @@ Analyses of biological and clinical data, each with the question, the data, the 
 <p>Predicting compound activity from ChEMBL, comparing random and scaffold splits.</p>
 :::
 
+::: {.project-row}
+### [Why UK clinical trials stop early](clinical-trials.qmd)
+<p class="meta">Clinical data · Python, pandas, ClinicalTrials.gov API</p>
+<p>How often 12,000 UK trials were stopped before finishing, and why industry and NHS trials stop for different reasons.</p>
+:::
+:::
+
 <h2 class="mixed">Earlier <span class="script">research</span></h2>
 
 ::: {.project-list}

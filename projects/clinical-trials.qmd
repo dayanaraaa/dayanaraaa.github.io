@@ -1,0 +1,56 @@
+---
+title: "Why UK clinical trials stop early"
+subtitle: "Clinical data project, December 2026 · Python, pandas, matplotlib"
+---
+
+## The question
+
+Most trials that start never make the news when they stop. I wanted to know how often UK trials are stopped before they finish, which kinds of trial are most at risk, and whether trials run by companies stop for different reasons from those run by universities and the NHS.
+
+## The data
+
+Every interventional trial with at least one UK site on [ClinicalTrials.gov](https://clinicaltrials.gov), downloaded through its public API in December 2026: 22,898 trials. For the stopping analysis I kept the 12,397 that started between 2005 and 2019 and have since closed, so that recent trials still running don't skew the results.
+
+## The approach
+
+1. Downloaded the records in pages of 1,000 from the ClinicalTrials.gov API v2 with Python.
+2. Flattened the nested JSON into one row per trial: status, phase, lead sponsor, start year, disease terms and the free-text reason for stopping.
+3. Counted a trial as stopped early if its status is terminated or withdrawn.
+4. Grouped trials into 13 disease areas using the MeSH terms the registry attaches to each one. A trial can fall in more than one area.
+5. Sorted the free-text stopping reasons into six groups with simple keyword rules, then checked samples by hand.
+
+## What I found
+
+![](clinical-trials-figures/1-trials-per-year.png){fig-alt="Line chart of UK trials started each year from 2005 to 2025. Industry trials rise from about 290 to over 700 and dip in 2020. Academic and NHS trials rise from about 125 to 615 in 2019, fall to about 400 in 2020 and have not recovered."}
+
+The number of new academic and NHS trials fell by a third in 2020 and had not recovered by 2025. Industry trials dipped and bounced back within a year. Some recent trials are registered late, so the last year or two may be slightly undercounted.
+
+![](clinical-trials-figures/2-stopped-by-phase.png){fig-alt="Bar chart of the share of trials stopped early by phase. Phase 1 11%, Phase 1/2 28%, Phase 2 19%, Phase 2/3 20%, Phase 3 16%, Phase 4 15%, no phase 10%."}
+
+About one in seven finished trials (15%) was stopped early. Combined phase 1/2 trials stopped most often, at 28%. These are often early cancer studies where a drug is dropped as soon as the first results look weak.
+
+![](clinical-trials-figures/3-stopped-by-area.png){fig-alt="Bar chart of the share stopped early by disease area. Cancer is highest at 19%, then blood and brain at 18%. Infections are lowest at 11%."}
+
+Cancer trials were the most likely to stop (19%) and infection trials the least (11%), but most disease areas sit within a few points of the average.
+
+![](clinical-trials-figures/4-why-stopped.png){fig-alt="Grouped bar chart of reasons for stopping. For academic and NHS trials: slow recruitment 40%, funding or staff 11%, safety or no benefit 10%, COVID-19 6%, business decision 4%. For industry: slow recruitment 19%, funding 1%, safety or no benefit 27%, COVID-19 2%, business decision 23%."}
+
+The clearest difference is in why trials stop. Industry trials stopped more often overall (17% against 11%), but half of those stops were for safety, lack of benefit or a business decision. Academic and NHS trials stopped mainly because they couldn't recruit enough patients: 40% of their stops, twice the industry rate.
+
+**What this means:** recruitment is the biggest avoidable reason UK trials fail, especially outside industry. Better feasibility checks and site selection before a trial opens, which rely on exactly this kind of registry data, could save many of them.
+
+## Why the analysis stops at 2019
+
+The stop-rate charts only include trials that started by the end of 2019. Most trials that started more recently are still running: only about a third of those that started in 2024 have closed. Their stop rate would be based on a small slice of early endings that isn't representative.
+
+2019 is a judgement call, and it sits on the edge of the pandemic. Among closed trials, 13 to 16% were stopped early each year from 2012 to 2018. That jumped to 21% for trials that started in 2019 and 24% for 2020, because many were still recruiting when COVID-19 arrived. I kept 2019 in so the analysis includes that disruption. Ending at 2018 instead gives a slightly lower overall rate (14% rather than 15%), and every other finding stays the same.
+
+## Limitations
+
+- The stopping reasons are free text written by each sponsor. My keyword rules put about one in six into "Other", and 13% of stopped trials gave no reason.
+- Multinational trials count if they have a single UK site, so this covers trials run in the UK, not only UK-led ones.
+- Statuses are self-reported and not always kept up to date. Trials with an unknown status were left out.
+
+## Code
+
+The three scripts (download, clean, chart) are on [GitHub](https://github.com/dayanaraaa/uk-clinical-trials). They run in about two minutes with pandas, requests and matplotlib.

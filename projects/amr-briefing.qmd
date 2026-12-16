@@ -2,22 +2,6 @@
 title: "Antimicrobial resistance in England"
 ---
 
-## The question
+In progress. A short research briefing on where antimicrobial resistance is rising in England, built from UKHSA and Fingertips data.
 
-<p class="todo">Placeholder</p>
-
-## The data
-
-<p class="todo">Placeholder</p>
-
-## The approach
-
-<p class="todo">Placeholder</p>
-
-## What I found
-
-<p class="todo">Placeholder</p>
-
-## Code
-
-<p class="todo">Placeholder</p>
+<p class="todo">To add when it's done: the question, the data, how I analysed it, what I found and a link to the code.</p>

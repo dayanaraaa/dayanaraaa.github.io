@@ -2,7 +2,7 @@
 title: "About"
 ---
 
-<p class="todo">Placeholder: three or four sentences on who you are, what you enjoy, and the roles you are looking for.</p>
+<p class="todo">To write: a few sentences on who I am, what I enjoy and the roles I'm looking for.</p>
 
 <h2 class="mixed">Skills <span class="script">&amp; tools</span></h2>
 
@@ -32,4 +32,4 @@ title: "About"
 
 ## CV
 
-<p class="todo">Placeholder: link to a PDF of your CV.</p>
+<p class="todo">To add: a link to my CV as a PDF.</p>
