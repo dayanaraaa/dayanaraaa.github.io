@@ -5,5 +5,5 @@ title: "Contact"
 I am looking for roles in bioinformatics, clinical data and research analysis in the UK. I would be glad to hear from you.
 
 - Email: upon request
-- LinkedIn: [linkedin.com/in/daleyva](https://www.linkedin.com/in/daleyva/)
+- LinkedIn: [linkedin.com/in/daleyva](https://www.linkedin.com/in/daleyva)
 - GitHub: [github.com/dayanaraaa](https://github.com/dayanaraaa)
