@@ -4,13 +4,17 @@ page-layout: article
 ---
 
 ::: {.hero .column-screen}
+<canvas class="ribbon" aria-hidden="true"></canvas>
+
 ::: {.inner}
 <div class="hero-name-wrap">
 <p class="hero-name" role="heading" aria-level="1">Dayanara Leyva</p>
-<p class="script hero-script" aria-hidden="true">portfolio</p>
+<p class="script hero-script" aria-hidden="true">Portfolio</p>
 </div>
 
-<p class="hero-line">Bioinformatics and data science graduate. I turn biological and clinical data into clear answers.</p>
+<p class="hero-line">Data science graduate, exploring and learning in a world increasingly shaped by AI.
+<br><br>
+This is my personal portfolio, showcasing my work, projects and interests more dynamically than a CV. I'm currently exploring new opportunities and looking for my next role.</p>
 :::
 :::
 
@@ -45,9 +49,9 @@ page-layout: article
 :::
 
 ::: {.project-row}
-### [Antimicrobial resistance in England](projects/amr-briefing.qmd)
-<p class="meta">Research briefing, coming soon</p>
-<p>Where resistance is rising fastest, and what it means for the NHS.</p>
+### [Two kinds of asthma in airway genes](projects/asthma-subtypes.qmd)
+<p class="meta">Bioinformatics · public gene expression data</p>
+<p>Splitting asthma patients into Type 2-high and Type 2-low groups, and why the low group is so hard to spot.</p>
 :::
 :::
 
@@ -80,3 +84,5 @@ A plain-English series on how science is paid for, for graduates weighing startu
 [Read the series](who-funds-science.qmd)
 :::
 :::
+
+<script src="ribbon.js"></script>

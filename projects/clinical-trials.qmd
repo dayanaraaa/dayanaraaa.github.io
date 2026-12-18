@@ -27,7 +27,7 @@ The number of new academic and NHS trials fell by a third in 2020 and had not re
 
 ![](clinical-trials-figures/2-stopped-by-phase.png){fig-alt="Bar chart of the share of trials stopped early by phase. Phase 1 11%, Phase 1/2 28%, Phase 2 19%, Phase 2/3 20%, Phase 3 16%, Phase 4 15%, no phase 10%."}
 
-About one in seven finished trials (15%) was stopped early. Combined phase 1/2 trials stopped most often, at 28%. These are often early cancer studies where a drug is dropped as soon as the first results look weak.
+About one in seven finished trials (15%) was stopped early. Combined phase 1/2 trials stopped most often, at 28%. About half of them are cancer studies, which often test a new drug and its dose in one trial.
 
 ![](clinical-trials-figures/3-stopped-by-area.png){fig-alt="Bar chart of the share stopped early by disease area. Cancer is highest at 19%, then blood and brain at 18%. Infections are lowest at 11%."}
 
@@ -49,6 +49,7 @@ The stop-rate charts only include trials that started by the end of 2019. Most t
 
 - The stopping reasons are free text written by each sponsor. My keyword rules put about one in six into "Other", and 13% of stopped trials gave no reason.
 - Multinational trials count if they have a single UK site, so this covers trials run in the UK, not only UK-led ones.
+- Sponsor types come from the registry's own categories, which aren't always right. For example, at least one company is listed as "other", so it falls in my academic and NHS group.
 - Statuses are self-reported and not always kept up to date. Trials with an unknown status were left out.
 
 ## Code

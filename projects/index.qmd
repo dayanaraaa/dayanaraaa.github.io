@@ -12,21 +12,19 @@ Analyses of biological and clinical data, each with the question, the data, the 
 :::
 
 ::: {.project-row}
-### [Antimicrobial resistance in England](amr-briefing.qmd)
-<p class="meta">Research briefing · R, public health data · coming soon</p>
-<p>A two-page brief on where resistance is rising, built from UKHSA and Fingertips data.</p>
+### [Two kinds of asthma in airway genes](asthma-subtypes.qmd)
+<p class="meta">Bioinformatics · Python, scikit-learn, NCBI GEO</p>
+<p>Splitting asthma patients into Type 2-high and Type 2-low groups from airway gene activity, and why the low group is so hard to spot.</p>
+:::
 :::
 
-::: {.project-row}
-### [Drug-target activity prediction](drug-target.qmd)
-<p class="meta">Cheminformatics · Python, RDKit · in progress</p>
-<p>Predicting compound activity from ChEMBL, comparing random and scaffold splits.</p>
-:::
+<h2 class="mixed">In <span class="script">progress</span></h2>
 
+::: {.project-list}
 ::: {.project-row}
-### [Why UK clinical trials stop early](clinical-trials.qmd)
-<p class="meta">Clinical data · Python, pandas, ClinicalTrials.gov API</p>
-<p>How often 12,000 UK trials were stopped before finishing, and why industry and NHS trials stop for different reasons.</p>
+### Taking a medical device from concept to launch
+<p class="meta">Case study · product, regulation and launch planning</p>
+<p>A mock inhaler-adherence app taken from idea to market: the need, UK regulation, evidence, project plan, launch and life after launch.</p>
 :::
 :::
 
@@ -43,5 +41,26 @@ Analyses of biological and clinical data, each with the question, the data, the 
 ### [Conserved drug pockets in coronaviruses](coronavirus-pockets.qmd)
 <p class="meta">CoronaCURE, 2024 · phylogenetics, PockDrug</p>
 <p>Which NSP12 and NSP13 pockets stay conserved as the virus evolves.</p>
+:::
+:::
+
+<h2 class="mixed">Projects of <span class="script">interest</span></h2>
+
+Questions I'd like to explore next.
+
+::: {.project-list}
+::: {.project-row}
+### Why UK clinical trials stop early
+<p>How often UK trials are stopped before finishing, and whether industry and NHS trials stop for different reasons.</p>
+:::
+
+::: {.project-row}
+### Antimicrobial resistance in England
+<p>Where resistance is rising fastest, using UKHSA and Fingertips public health data.</p>
+:::
+
+::: {.project-row}
+### Drug-target activity prediction
+<p>Predicting compound activity from ChEMBL, and how much a model's score depends on how the data is split.</p>
 :::
 :::

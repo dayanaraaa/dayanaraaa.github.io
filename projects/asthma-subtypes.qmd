@@ -1,0 +1,54 @@
+---
+title: "Two kinds of asthma in airway genes"
+subtitle: "Bioinformatics project, December 2026 · Python, scikit-learn, public gene expression data"
+---
+
+## The question
+
+Asthma is often treated as one disease, but the newest asthma drugs only work well for some patients. Biologics such as benralizumab (anti-IL-5 receptor) and dupilumab (anti-IL-4/IL-13) block Type 2 inflammation, so they help most when that inflammation is there. I wanted to see whether gene activity in airway cells splits patients into clear groups, and how different each group looks from a healthy airway.
+
+## The data
+
+Airway lining cells brushed from the lungs of 62 adults with mild-to-moderate asthma, none on inhaled steroids, and 43 healthy adults, measured on Affymetrix microarrays ([GSE67472](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE67472), Christenson et al., 2015). The data is public on NCBI GEO and already normalised.
+
+## The approach
+
+1. Downloaded the expression table and patient details from GEO and attached gene names from NCBI's gene list.
+2. Scored everyone on three genes known to rise with Type 2 inflammation (POSTN, SERPINB2, CLCA1): how far each person sits from the healthy average, in healthy standard deviations, averaged across the three.
+3. Split the asthma patients in two with a Gaussian mixture model on that score, then checked my groups against the labels the original study published.
+4. Compared each group with healthy airways gene by gene (Welch t-test, Benjamini-Hochberg correction for ~19,000 tests).
+5. Trained a logistic regression on the 5,000 most variable genes to tell asthma from healthy, with every prediction made on unseen people (5-fold cross-validation, repeated 5 times). The model never saw the Th2 groups; I used them afterwards to see who it missed.
+
+## What I found
+
+![](asthma-subtypes-figures/1-th2-score.png){fig-alt="Dot plot of a three-gene Type 2 score. 43 healthy people cluster around 0. 25 asthma patients labelled Th2-low sit between 0 and 2. 37 asthma patients labelled Th2-high sit between 3 and 8."}
+
+About 6 in 10 patients (37 of 62) had a clear Type 2 signal in their airway cells. The other 25 scored close to healthy people. My split agreed with the original study's for 59 of 62 patients.
+
+![](asthma-subtypes-figures/2-genes-changed.png){fig-alt="Bar chart of genes changed versus healthy airways. Th2-high asthma: 205 genes. Th2-low asthma: 0 genes."}
+
+Th2-high airways differed from healthy ones in 205 genes. Th2-low airways differed in none at the same threshold, even though these people have asthma.
+
+![](asthma-subtypes-figures/3-top-genes.png){fig-alt="Bar chart of the ten genes most raised in Th2-high asthma compared with healthy airways, excluding POSTN, SERPINB2 and CLCA1. CST1 is 18.6 times higher, CPA3 7.6, CEACAM5 6.4, PRR4 6.2, ITLN1 4.1, CST4 3.6, PCAT19 3.2, CDC42EP5 3.0, SERPINB10 3.0, TPSAB1 2.9."}
+
+Leaving out the three genes used to define the groups, the biggest rise was in CST1 (about 19 times higher), a gene repeatedly linked to Type 2 airway disease. CPA3 and TPSAB1 are mast-cell genes, which points to mast cells moving into the airway lining in this group.
+
+![](asthma-subtypes-figures/4-model.png){fig-alt="Bar chart of the share of each group a gene-based model labels as asthma. Th2-high asthma 100%, Th2-low asthma 48%, healthy people 19% (false alarms)."}
+
+A model trained on airway genes flagged every Th2-high patient as asthma, but only about half of the Th2-low patients, little better than chance. Its ability to separate Th2-high asthma from healthy airways was near perfect (ROC AUC 0.99), against 0.72 for Th2-low.
+
+**What this means:** Type 2-high asthma has a strong, consistent signal that drugs and diagnostics can target. Type 2-low asthma doesn't show up in these airway cells, which is part of why it has fewer targeted treatments, and why drugs acting further upstream, such as the anti-TSLP antibody tezepelumab, are valuable for patients outside the Type 2-high group.
+
+## Limitations
+
+- One study of 105 people with mild-to-moderate asthma who weren't taking steroids, so it says little about severe asthma, where biologics are actually used.
+- Microarray data, which measures fewer genes and less precisely than RNA-seq.
+- The groups are defined by three Type 2 genes, so other genes on the same pathway will partly differ by construction. Chart 3 leaves out the three defining genes but not their neighbours.
+- Airway brushings capture lining cells only. Th2-low asthma may still show differences in other cell types, such as neutrophils or smooth muscle.
+
+## Code
+
+One notebook that runs end to end in Google Colab in about a minute on GitHub! [Find it here](https://github.com/dayanaraaa/asthma_subtypes). It uses pandas, scipy, statsmodels, scikit-learn and matplotlib.
+
+## Disclosure
+This project was intended as practice for using AI in research. This project was done with an AI assistant (Claude) to help refine the starting code and text. I checked, reran and changed the analysis myself, and the interpretation is my own.

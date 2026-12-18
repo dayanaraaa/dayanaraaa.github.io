@@ -2,7 +2,11 @@
 title: "About"
 ---
 
-<p class="todo">To write: a few sentences on who I am, what I enjoy and the roles I'm looking for.</p>
+<p class="todo">
+I am an extremely curious person and, what I proudly claim, lifelong learner. Beyond my interests and experiences, I am always on the hunt for something new to explore. Some of my less formal intersts include art history, sketching (though not well), cooking, and travelling.
+<br><br>
+I also worked with animals growing up! So I have some earlier volunteer experience centred around animal care. Having worked with a range of animals, from snakes to gerbils, in veterinary settings, it remains an interest of mine, and I am actively seeking further volunteering opportunities involving animals.
+</p>
 
 <h2 class="mixed">Skills <span class="script">&amp; tools</span></h2>
 

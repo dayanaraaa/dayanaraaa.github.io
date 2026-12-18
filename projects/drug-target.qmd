@@ -1,7 +1,0 @@
----
-title: "Drug-target activity prediction"
----
-
-In progress. Predicting whether compounds are active against a drug target using ChEMBL data, and comparing random and scaffold splits to see how much a model's score depends on how the data is split.
-
-<p class="todo">To add when it's done: the question, the data, how I analysed it, what I found and a link to the code.</p>

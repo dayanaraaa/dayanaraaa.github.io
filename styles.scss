@@ -1,34 +1,37 @@
 /*-- scss:defaults --*/
-// Palette: navy, teal, brown, grey, light grey
-$navy: #0a273a;
-$teal: #538585;
-$brown: #67503d;
-$grey: #a5a5a5;
-$light: #eeeeee;
-// Roles (kept as names used below)
-$cream: $light;   // page background
-$walnut: $navy;   // text and dark band
-$maroon: $brown;  // links, cursive word, timeline dots
-$olive: $brown;   // small labels and placeholders (teal is too light for small text)
+// Dark palette: very dark blue page, light text, teal and ember accents
+$bg: #07131f;        // page background
+$surface: #0d1f2f;   // bands and boards
+$line: #1a3347;      // grid lines, ring tracks
+$text: #e6e9ec;      // body text
+$muted: #9fb0bf;     // small labels
+$teal: #6fa3a3;      // secondary accent
+$ember: #e0915a;     // links, years, dots (from the header ribbon)
+// Old role names, remapped so the rules below still read sensibly
+$cream: $bg;
+$walnut: $text;
+$maroon: $ember;
+$olive: $muted;
+$brown: $ember;
 
-$body-bg: $cream;
-$body-color: $walnut;
-$link-color: $maroon;
-$navbar-bg: $cream;
-$navbar-fg: $walnut;
-$navbar-hl: $maroon;
-$footer-bg: $cream;
-$footer-fg: $walnut;
+$body-bg: $bg;
+$body-color: $text;
+$link-color: $ember;
+$navbar-bg: $bg;
+$navbar-fg: $text;
+$navbar-hl: $ember;
+$footer-bg: $bg;
+$footer-fg: $muted;
 
 $font-family-sans-serif: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
 $headings-font-family: "EB Garamond", Georgia, serif;
 $headings-font-weight: 500;
-$headings-color: $walnut;
+$headings-color: $text;
 $font-size-root: 18px;
 $line-height-base: 1.6;
 
 /*-- scss:rules --*/
-@import url("https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Pinyon+Script&family=Source+Sans+3:wght@400;600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,400&family=Source+Sans+3:wght@400;600&display=swap");
 
 h1, h2, h3 { letter-spacing: 0; }
 h1.title { font-size: 3rem; }
@@ -43,15 +46,16 @@ h3 { font-size: 1.4rem; }
 
 // Home hero, with the one graph-paper grid on the site
 .hero {
-  background-color: $cream;
-  background-image:
-    linear-gradient(to right, #dddddd 1px, transparent 1px),
-    linear-gradient(to bottom, #dddddd 1px, transparent 1px);
-  background-size: 32px 32px;
-  padding: 6rem 1.5rem 5rem;
+  position: relative;
+  overflow: hidden;
+  background: $bg;
+  padding: 9rem 1.5rem 8rem;
+  text-align: center;
 }
-.hero .hero-name { position: relative; z-index: 0; font-family: "EB Garamond", Georgia, serif; font-weight: 500; font-size: 4.5rem; line-height: 1.05; margin: 0 0 1rem; }
-.hero .hero-line { font-size: 1.3rem; max-width: 34rem; margin: 2.5rem 0 0; }
+.hero canvas.ribbon { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
+.hero .inner { position: relative; z-index: 1; }
+.hero .hero-name { font-family: "EB Garamond", Georgia, serif; font-weight: 500; font-size: 4.8rem; line-height: 1.05; margin: 0; color: #fff; text-shadow: 0 0 24px rgba(7,19,31,0.85); }
+.hero .hero-line { font-size: 1.25rem; max-width: 32rem; margin: 2.5rem auto 0; color: $text; text-shadow: 0 0 14px rgba(7,19,31,0.95), 0 0 4px rgba(7,19,31,0.9); }
 
 // Full-width dark walnut band
 section#selected-work { margin-top: 1rem; }
@@ -60,8 +64,8 @@ section#selected-work { margin-top: 1rem; }
 h2.mixed { font-size: 2.4rem; }
 h2.mixed .script { font-family: "EB Garamond", Georgia, serif; font-weight: 600; font-size: 1em; color: inherit; margin-left: 0; line-height: inherit; }
 
-.hero-name-wrap { position: relative; display: inline-block; }
-.hero-script { position: absolute; right: -3.2rem; bottom: -3rem; font-size: 3.6rem; margin: 0; transform: rotate(-6deg); }
+.hero-name-wrap { display: block; }
+.hero-script { font-family: "Cormorant Garamond", "EB Garamond", Georgia, serif; font-style: italic; font-weight: 400; font-size: 1.7rem; letter-spacing: -0.01em; color: #f2d3b0; margin: 0.3rem 0 0; text-shadow: 0 0 18px rgba(7,19,31,0.9); }
 
 // Number rings
 .numbers { padding: 3.5rem 1.5rem 1rem; }
@@ -69,11 +73,11 @@ h2.mixed .script { font-family: "EB Garamond", Georgia, serif; font-weight: 600;
 .ring-fig { margin: 0; text-align: center; }
 .ring { width: 9rem; height: 9rem; }
 .ring circle { fill: none; stroke-width: 9; }
-.ring .track { stroke: #d9d9d9; }
+.ring .track { stroke: $line; }
 .ring .value { transform: rotate(-90deg); transform-origin: 50% 50%; stroke-linecap: butt; }
 .ring .maroon { stroke: $maroon; }
 .ring .olive { stroke: $teal; }
-.ring .walnut { stroke: $walnut; }
+.ring .walnut { stroke: $text; }
 .ring text { font-family: "EB Garamond", Georgia, serif; font-size: 22px; fill: $walnut; text-anchor: middle; }
 .ring-fig figcaption { margin-top: 0.5rem; font-size: 0.95rem; color: $walnut; }
 .rings + p { margin-top: 2rem; }
@@ -82,36 +86,36 @@ h2.mixed .script { font-family: "EB Garamond", Georgia, serif; font-weight: 600;
 
 // Skills board: dark grid with scattered labels
 .board {
-  background-color: $walnut;
+  background-color: $surface;
   background-image:
-    linear-gradient(to right, #1c3a4e 1px, transparent 1px),
-    linear-gradient(to bottom, #1c3a4e 1px, transparent 1px);
+    linear-gradient(to right, $line 1px, transparent 1px),
+    linear-gradient(to bottom, $line 1px, transparent 1px);
   background-size: 36px 36px;
-  color: $cream;
+  color: $text;
   margin-top: 4rem;
   padding: 4rem 1.5rem;
 }
-.board h2 { color: $cream; margin-top: 0; }
+.board h2 { color: $text; margin-top: 0; }
 .scatter { list-style: none; padding: 0; margin: 2rem 0 0; position: relative; height: 22rem; }
-.scatter li { position: absolute; left: var(--x); top: var(--y); background: $cream; color: $walnut; padding: 0.4rem 1rem; font-size: 1rem; white-space: nowrap; }
-.scatter li:nth-child(3n+2) { background: $teal; color: #fff; }
+.scatter li { position: absolute; left: var(--x); top: var(--y); background: $text; color: $bg; padding: 0.4rem 1rem; font-size: 1rem; white-space: nowrap; }
+.scatter li:nth-child(3n+2) { background: $teal; color: $bg; }
 @media (max-width: 700px) {
   .scatter { height: auto; display: flex; flex-wrap: wrap; gap: 0.75rem; }
   .scatter li { position: static; }
 }
 
 .band-olive {
-  background: $brown;
-  color: $cream;
+  background: $surface;
+  color: $text;
   padding: 4rem 1.5rem;
 }
-.band-olive h2 { color: $cream; margin-top: 0; }
-.band-olive a { color: $cream; text-decoration: underline; }
+.band-olive h2 { color: $text; margin-top: 0; }
+.band-olive a { color: $ember; text-decoration: underline; }
 
 // Diagonal timeline: dots on a line, labels sit above-right of each dot
 .diag { position: relative; height: 38rem; margin-top: 1.5rem; }
 .diag svg.line { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-.diag svg.line line { stroke: $walnut; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.diag svg.line line { stroke: $muted; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
 .diag .dot { position: absolute; width: 0.8rem; height: 0.8rem; background: $maroon; transform: translate(-50%, -50%); }
 .diag .stop { position: absolute; width: 16rem; transform: translate(1rem, -0.6rem); }
 .diag .stop .year { font-family: "EB Garamond", Georgia, serif; font-weight: 600; font-size: 1.6rem; color: $maroon; line-height: 1; display: block; margin-bottom: 0.2rem; }
@@ -122,19 +126,19 @@ h2.mixed .script { font-family: "EB Garamond", Georgia, serif; font-weight: 600;
 }
 
 .band-dark {
-  background: $walnut;
-  color: $cream;
+  background: $surface;
+  color: $text;
   margin-top: 4rem;
   padding: 4rem 1.5rem;
 }
 .inner { max-width: 800px; margin: 0 auto; }
-.band-dark h2, .band-dark h3 { color: $cream; margin-top: 0; }
-.band-dark a { color: $cream; text-decoration: underline; }
+.band-dark h2, .band-dark h3 { color: $text; margin-top: 0; }
+.band-dark a { color: $ember; text-decoration: underline; }
 
 // Project list: plain rows, no boxes or tags
 .project-list { margin-top: 1.5rem; }
 .project-row { padding: 1.25rem 0; }
-.project-row h3 { margin: 0 0 0.25rem; }
+.project-row h3 { margin: 0 0 0.25rem; font-weight: 400; color: $walnut; }
 .project-row h3 a { color: $walnut; text-decoration: none; }
 .project-row h3 a:hover { color: $maroon; }
 .project-row .meta { color: $olive; margin: 0 0 0.25rem; }
@@ -152,7 +156,12 @@ h2.mixed .script { font-family: "EB Garamond", Georgia, serif; font-weight: 600;
 
 
 @media (max-width: 600px) {
-  .hero-name-wrap { display: block; }
-  .hero-script { position: static; display: block; text-align: right; font-size: 2.6rem; margin-top: -0.6rem; }
-  .hero .hero-name { position: relative; z-index: 0; font-size: 3rem; }
+  .hero { padding: 6rem 1.25rem 5rem; }
+  .hero .hero-name { font-size: 3rem; }
+  .hero-script { font-size: 1.35rem; }
 }
+
+// Charts and figures: keep their light panels from glaring on the dark page
+.quarto-figure img, main img { border-radius: 2px; }
+.navbar .navbar-title { color: $text; }
+.nav-footer, .nav-footer a { color: $muted; }

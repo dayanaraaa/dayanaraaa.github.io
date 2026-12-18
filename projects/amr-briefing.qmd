@@ -1,7 +1,0 @@
----
-title: "Antimicrobial resistance in England"
----
-
-In progress. A short research briefing on where antimicrobial resistance is rising in England, built from UKHSA and Fingertips data.
-
-<p class="todo">To add when it's done: the question, the data, how I analysed it, what I found and a link to the code.</p>
